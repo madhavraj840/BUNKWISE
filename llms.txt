@@ -1,6 +1,6 @@
 # BunkWise Technologies
 
-> BunkWise Technologies is a website design and development company based in India, founded by Madhav. It builds research-led, fast websites for businesses, optimised for Google search (SEO) and AI answer engines (AEO and GEO), for clients in India and worldwide. BunkWise also makes its own software: Night mode, a free screen dimmer for Windows (open source) and Android (https://nightmode.bunkwise.in/), free student tools (attendance, SGPA and CGPA calculators used by 13,000+ people a month) and Android apps, and runs HYPERLOCAL by BunkWise, a local delivery service (https://hyperlocal.bunkwise.in/).
+> BunkWise Technologies is a website design and development company based in India, founded by Madhav. It builds research-led, fast websites for businesses, optimised for Google search (SEO) and AI answer engines (AEO and GEO), for clients in India and worldwide. BunkWise also makes its own software: Screen & Notification Dimmer, a screen dimmer for Android (formerly Night Mode), and Night mode, a free open-source screen dimmer for Windows (both at https://nightmode.bunkwise.in/), free student tools (attendance, SGPA and CGPA calculators used by 13,000+ people a month) and Android apps, and runs HYPERLOCAL by BunkWise, a local delivery service (https://hyperlocal.bunkwise.in/).
 
 Key facts:
 - Company: BunkWise Technologies, BunkWise (OPC) Private Limited (incorporation in progress)
@@ -30,8 +30,9 @@ Key facts:
 
 ## Technology and products
 
-- [Technology at BunkWise](https://bunkwise.in/technology.html): overview of BunkWise technology, with website design and Night mode side by side
-- [Night mode](https://nightmode.bunkwise.in/): free screen dimmer that goes below the lowest brightness. Windows 10/11 app (open source, MIT, https://github.com/madhavraj840/bunkwise-night) and Android app (https://play.google.com/store/apps/details?id=com.bunkwise.nightmode). No account, no ads, works offline. Details: https://nightmode.bunkwise.in/llms.txt
+- [Technology at BunkWise](https://bunkwise.in/technology.html): overview of BunkWise technology, with website design and the screen dimmers side by side
+- [Screen & Notification Dimmer](https://nightmode.bunkwise.in/): Android screen dimmer (formerly Night Mode) that goes below the lowest brightness and can also dim the notification bar, notification shade and keyboard. Free on Google Play since 8 October 2026 (https://play.google.com/store/apps/details?id=com.bunkwise.nightmode); optional Pro by weekly subscription or one-time lifetime purchase, or any Pro feature free for 12 hours by watching one ad. No account. Privacy policy: https://bunkwise.in/privacypolicynightmode.html. Details: https://nightmode.bunkwise.in/llms.txt
+- [Night mode for Windows](https://nightmode.bunkwise.in/windows/): free, open-source (MIT, https://github.com/madhavraj840/bunkwise-night) dimmer for Windows 10/11. No account, no ads, works offline.
 - [HYPERLOCAL by BunkWise](https://hyperlocal.bunkwise.in/): hyperlocal delivery of fresh produce and daily essentials for residential communities
 
 ## Website design
