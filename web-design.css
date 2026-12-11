@@ -58,6 +58,8 @@ section[id], #seo-plans, .work-card, .qa { scroll-margin-top: 16px; }
 .familiar-close a { font-weight: 500; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Portfolio */
+.work-set { font-size: 20px; font-weight: 600; margin: 48px 0 18px; }
+.work-set:first-of-type { margin-top: 0; }
 .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .work-card {
     background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
