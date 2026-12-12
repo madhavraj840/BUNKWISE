@@ -62,7 +62,7 @@ def price(region, key):
 def bunkwise_table(region):
     r = R[region]
     tax = ('Prices exclude GST.' if r['gst'] else
-           'Any local sales tax or VAT depends on your own country\'s rules for services bought from abroad; your accountant can confirm.')
+           'Any local sales tax or VAT depends on your own country\'s rules for services bought from abroad. Your accountant can tell you for sure.')
     rows = '\n'.join(
         f'                        <tr><th scope="row">{n}</th><td>{price(region, k)}</td><td>{d}</td><td>{inc}</td></tr>'
         for k, n, d, inc in PACKAGES)
@@ -89,7 +89,7 @@ def bunkwise_table(region):
                 </table>
             </div>
             <p class="sources">BunkWise prices as published on the <a href="/website-design.html#qa-prices">pricing page</a>. {tax}</p>
-            <p class="bw-why"><strong>Why businesses choose BunkWise:</strong> one person is accountable for your project from the first message to launch day. You get a page-by-page plan and a fixed price before any work starts, you review a private preview before anything goes live, and every package and price is published, so there is nothing to negotiate. BunkWise has taken on {PROJECTS}. <a href="/website-design.html#contact">Get a free quote</a>.</p>
+            <p class="bw-why"><strong>Why businesses choose BunkWise:</strong> you talk to the same person from your first message till launch day. Before any work starts, you get a page-by-page plan and a fixed price. You see a private preview before anything goes live, and every package and price is out in the open, so there's nothing to bargain over. BunkWise has taken on {PROJECTS}. <a href="/website-design.html#contact">Get a free quote</a>.</p>
 <!-- /bunkwise -->'''
 
 
@@ -204,7 +204,7 @@ def render(p, posts, template):
         'tags': ''.join(f'<li>{html.escape(t)}</li>' for t in p.get('tags', [])), 'banner': banner,
         'body': body, 'faq': faq_html, 'related': related,
         'cta_title': html.escape(p.get('cta_title', 'Want a website that pays for itself?')),
-        'cta_text': p.get('cta_text', 'BunkWise builds research-led websites with SEO and AI-search optimisation built in. See live client sites and every price upfront.'),
+        'cta_text': p.get('cta_text', 'BunkWise makes websites based on proper research, with SEO and AI search setup built in. See live client sites and every price upfront.'),
     }
     out = re.sub(r'\{\{(\w+)\}\}', lambda m: fill[m.group(1)], template)
     return out, body, faq_html, all_words
