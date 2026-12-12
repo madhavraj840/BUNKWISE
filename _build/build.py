@@ -28,7 +28,7 @@ SEO_PLANS = [
     ('seoAdv', 'Advanced SEO', '4–8 content pieces a month, digital PR and outreach, conversion-rate optimisation, quarterly strategy call'),
 ]
 GROUP_ORDER = ['Countries', 'US states', 'Cities', 'SEO costs', 'Hiring guides']
-PROJECTS = '12 client projects so far, including 3 for international clients (2 in the UAE, 1 in progress)'  # keep in sync with website-design.html
+PROJECTS = '37 client projects so far, including 28 for international clients (25 in the US, UK and Canada, 2 in the UAE, 1 in progress)'  # keep in sync with website-design.html
 BUNKWISE_BLOCK = re.compile(r'<!-- bunkwise -->.*?<!-- /bunkwise -->', re.S)
 
 
