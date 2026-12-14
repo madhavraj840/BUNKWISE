@@ -1,0 +1,11 @@
+.git
+_build
+_worker
+wrangler.jsonc
+.assetsignore
+README.md
+LICENSE
+CNAME
+node_modules
+.wrangler
+graphify-out
