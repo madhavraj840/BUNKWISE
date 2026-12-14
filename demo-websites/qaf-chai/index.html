@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qaf Chai | Malabar Chai &amp; Bites, Abu Shagara, Sharjah</title>
+<meta name="description" content="Minimal. Strong. Malabar. Fresh milk tea, biriyani, porotta specials and charcoal grill behind Day to Day, Abu Shagara, Sharjah. Open daily 12 PM to 12 AM.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2ede4;--paper:#fbf8f2;--ink:#151210;--soft:#2a2420;--chai:#b4622a;--milk:#e9d7bd;--mute:#6f655d;--line:#e2d9cb;--r:22px;--rs:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button,input{font-family:inherit}ul{list-style:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.d{font-family:'Bricolage Grotesque',Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:.95}
+.demo{background:var(--ink);color:#bfb5aa;font-size:12px;text-align:center;padding:8px 12px}.demo b{color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(242,237,228,.97);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:12px}
+.q{width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:24px;font-weight:700;line-height:1;padding-bottom:4px}
+.logo b{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px;letter-spacing:.02em}
+.logo small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:-2px}
+nav{display:flex;align-items:center;gap:4px}
+nav a{font-weight:600;font-size:15px;padding:10px 14px;border-radius:var(--rs)}nav a:hover{background:var(--paper)}
+nav a.call{background:var(--ink);color:var(--paper);margin-left:8px}nav a.call:hover{background:var(--chai)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);background:var(--paper);border-radius:var(--rs);position:relative;cursor:pointer}
+.burger i,.burger i:before,.burger i:after{position:absolute;left:13px;right:13px;top:50%;height:2px;background:var(--ink);content:"";border-radius:2px}
+.burger i:before{top:-7px;left:0;right:0}.burger i:after{top:7px;left:0;right:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;padding:16px 26px;border-radius:14px;background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);cursor:pointer}
+.btn:hover{background:var(--chai);border-color:var(--chai)}
+.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:var(--ink);color:var(--paper)}
+.btn.c{background:var(--chai);border-color:var(--chai)}.btn.c:hover{background:var(--ink);border-color:var(--ink)}
+.arr{font-size:18px;line-height:1}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;padding:22px 0 0}
+.hm{background:var(--paper);border-radius:28px;padding:56px 48px 44px;display:flex;flex-direction:column;justify-content:space-between;min-height:580px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--chai)}
+h1{font-size:clamp(60px,10vw,138px);margin:18px 0 0}
+h1 span{display:block}h1 span:nth-child(2){color:var(--chai)}
+.hm p{font-size:18px;color:var(--soft);max-width:470px;margin:26px 0 30px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.hv{background:var(--ink);border-radius:28px;color:var(--paper);padding:34px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;min-height:580px}
+.hv svg{width:72%;max-width:260px;margin:10px auto 0;display:block}
+.tag{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #3a322c;padding-top:20px}
+.tag small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a99d91}
+.tag b{font-size:22px;font-weight:700}
+.tag .pr{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:56px;line-height:.9;color:var(--milk)}
+.tag .pr sub{font-size:16px;font-family:Inter;font-weight:600;vertical-align:baseline;margin-right:4px;color:#a99d91}
+.vtop{display:flex;justify-content:space-between;font-size:13px;color:#a99d91;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+
+/* facts row */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.fact{background:var(--paper);border-radius:var(--r);padding:22px 24px}
+.fact small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.fact b{font-size:17px;font-weight:700;line-height:1.35;display:block}
+.sq{display:inline-block;width:10px;height:10px;border-radius:3px;background:#bdb3a6;margin-right:8px;vertical-align:1px}.sq.on{background:#2e9a57}
+
+section{padding:96px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(40px,6vw,76px)}
+.lede{color:var(--mute);max-width:430px;font-size:17px}
+
+/* story */
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.st{border-radius:var(--r);padding:32px 30px 34px;background:var(--paper)}
+.st .w{font-size:clamp(40px,4.6vw,58px);margin-bottom:18px}
+.st p{color:var(--mute)}
+.st.k{background:var(--ink);color:var(--paper)}.st.k p{color:#b9ada1}
+.st.h{background:var(--chai);color:var(--paper)}.st.h p{color:#f3dfcf}
+
+/* chai counter */
+.counter{background:var(--ink);color:var(--paper);border-radius:28px;padding:48px}
+.counter .sh{margin-bottom:28px}.counter .lede{color:#b9ada1}
+.cups{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cup{border:1px solid #3a322c;border-radius:18px;padding:22px 18px}
+.cup .pr{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:46px;line-height:1;color:var(--milk)}
+.cup .pr sub{font:600 13px Inter;color:#a99d91;vertical-align:baseline;margin-right:3px}
+.cup b{display:block;margin-top:14px;font-weight:600}
+
+/* menu */
+.menu{display:grid;grid-template-columns:240px 1fr;gap:16px;align-items:start}.menu>*{min-width:0}
+.side{position:sticky;top:90px;background:var(--paper);border-radius:var(--r);padding:12px}
+.search{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:var(--rs);padding:13px 14px;font-size:15px;margin-bottom:8px;outline:none}
+.search:focus{border-color:var(--ink)}
+.cat{display:flex;justify-content:space-between;width:100%;text-align:left;border:0;background:none;padding:11px 14px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;color:var(--soft)}
+.cat span{color:var(--mute);font-weight:500}
+.cat:hover{background:var(--bg)}.cat.on{background:var(--ink);color:var(--paper)}.cat.on span{color:#a99d91}
+.board{background:var(--paper);border-radius:var(--r);padding:8px 34px 26px}
+.grp{padding-top:28px}
+.grp h3{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em;display:flex;align-items:baseline;gap:12px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.grp h3 small{font:600 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.rows{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.row{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .nm{font-weight:600}.row .dots{flex:1;border-bottom:1px dotted #c9bdac;transform:translateY(-4px)}
+.row .p{font-weight:700;white-space:nowrap}.row .p sub{font-size:11px;color:var(--mute);vertical-align:baseline;margin-right:3px;font-weight:600}
+.empty{padding:40px 0;color:var(--mute);display:none}
+.mnote{font-size:13px;color:var(--mute);margin-top:22px}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:16px}
+.box{background:var(--paper);border-radius:var(--r);padding:32px}
+.box h3{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
+tr:last-child td{border-bottom:0}tr.today td{color:var(--chai);font-weight:700}
+.addr{font-size:19px;font-weight:600;line-height:1.45}.addr small{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-top:4px}
+iframe{width:100%;height:280px;border:0;border-radius:16px;margin:18px 0;background:#e6ddcf}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.pay{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+
+/* closing */
+.close{margin-top:96px;background:var(--chai);color:var(--paper);border-radius:28px;padding:56px 48px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end}
+.close h2{font-size:clamp(44px,7vw,92px)}
+.close p{color:#f3dfcf;margin-top:16px;max-width:460px}
+.close .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}.close .btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+footer{padding:40px 0 34px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--ink);text-decoration:underline}
+.mbar{display:none}
+
+@media(max-width:980px){
+ .cups{grid-template-columns:repeat(3,1fr)}
+ .facts{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+ body{padding-bottom:84px}
+ .burger{display:block}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 20px 16px;gap:2px}
+ nav.open{display:flex}nav a{padding:15px 4px;font-size:18px;border-bottom:1px solid var(--line);border-radius:0}nav a.call{margin:10px 0 0;text-align:center;border-radius:var(--rs);border:0}
+ .hero{grid-template-columns:1fr;padding-top:14px}
+ .hm{min-height:0;padding:34px 24px 28px;border-radius:24px}
+ .hv{min-height:0;border-radius:24px;padding:24px}.hv svg{width:46%;max-width:170px}
+ .tag .pr{font-size:44px}
+ .facts{gap:10px}.fact{padding:18px}
+ section{padding-top:64px}
+ .story{grid-template-columns:1fr}
+ .counter{padding:30px 20px;border-radius:24px}
+ .cups{grid-template-columns:1fr 1fr;gap:10px}
+ .menu{grid-template-columns:1fr}
+ .side{position:sticky;top:69px;z-index:20;border-radius:0 0 18px 18px;margin:0 -20px;padding:10px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.cats::-webkit-scrollbar{display:none}
+ .cat{flex:none;width:auto;background:var(--paper);gap:8px}
+ .board{padding:4px 20px 22px}
+ .rows{grid-template-columns:1fr}
+ .visit{grid-template-columns:1fr}.box{padding:24px 20px}
+ .btn{width:100%}.cta,.btns{flex-direction:column}
+ .close{grid-template-columns:1fr;padding:36px 24px;border-radius:24px;margin-top:64px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:50}
+ .mbar a{text-align:center;font-weight:700;padding:16px 0;border-radius:14px;background:var(--paper);border:1.5px solid var(--ink)}
+ .mbar a+a{background:var(--ink);color:var(--paper)}
+}
+@media(max-width:420px){.logo small{display:none}.facts{grid-template-columns:1fr}.cup .pr{font-size:40px}}
+</style>
+</head>
+<body>
+
+<div class="demo">Concept demo by <b>Bunkwise Technologies</b> &mdash; sample design, not the official website</div>
+
+<header><div class="wrap hd">
+ <a href="#top" class="logo"><div class="q">ق</div><div><b>QAF CHAI</b><small>Abu Shagara, Sharjah</small></div></a>
+ <button class="burger" id="bg" aria-label="Open menu"><i></i></button>
+ <nav id="nv"><a href="#story">Story</a><a href="#menu">Menu</a><a href="#visit">Visit</a><a class="call" href="tel:+971526575773">Call +971 52 657 5773</a></nav>
+</div></header>
+
+<main class="wrap" id="top">
+
+<div class="hero">
+ <div class="hm">
+  <div>
+   <div class="kick">Malabar chai &amp; bites &middot; Sharjah</div>
+   <h1 class="d"><span>Minimal.</span><span>Strong.</span><span>Malabar.</span></h1>
+  </div>
+  <div>
+   <p>The authentic flavours of Malabar with the warmth of Arabian hospitality. Fresh milk tea, biriyani, porotta specials and charcoal grill, behind Day to Day in Abu Shagara.</p>
+   <div class="cta"><a class="btn" href="#menu">See the full menu <span class="arr">&rarr;</span></a><a class="btn o" href="https://maps.app.goo.gl/xA8XQtkWfXU6DT98A" target="_blank" rel="noopener">Get directions</a></div>
+  </div>
+ </div>
+ <div class="hv">
+  <div class="vtop"><span>Est. 2026</span><span>Glass no. 01</span></div>
+  <svg viewBox="0 0 200 240" aria-hidden="true">
+   <path d="M38 34 L162 34 L148 222 Q147 230 139 230 L61 230 Q53 230 52 222 Z" fill="#2a2420" stroke="#e9d7bd" stroke-width="3"/>
+   <path d="M45 74 L155 74 L148 222 Q147 230 139 230 L61 230 Q53 230 52 222 Z" fill="#b4622a"/>
+   <path d="M45 74 L155 74 L153 98 L47 98 Z" fill="#e9d7bd"/>
+   <path d="M48 112 L152 112 L151 124 L49 124 Z" fill="#9b5223"/>
+   <path d="M40 34 L160 34" stroke="#e9d7bd" stroke-width="3"/>
+   <path d="M86 22 q-8 -9 0 -18 M106 22 q-8 -9 0 -18 M126 22 q-8 -9 0 -18" stroke="#6f655d" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div class="tag"><div><small>House pour</small><b>Fresh Milk Tea</b></div><div class="pr"><sub>AED</sub>2</div></div>
+ </div>
+</div>
+
+<div class="facts">
+ <div class="fact"><small>Right now</small><b><span class="sq" id="sq"></span><span id="st">Checking...</span></b></div>
+ <div class="fact"><small>Hours</small><b>Every day<br>12 PM &ndash; 12 AM</b></div>
+ <div class="fact"><small>Find us</small><b>Behind Day to Day,<br>Abu Shagara</b></div>
+ <div class="fact"><small>Rated</small><b>5.0 on Google<br>Dine-in</b></div>
+</div>
+
+<section id="story">
+ <div class="sh"><h2 class="d">Three words.<br>One cup.</h2><p class="lede">Some cups hold tea. Ours holds a tradition. Qaf Chai brings the chai and bites of Kerala's Malabar coast to Sharjah, served the way they are back home.</p></div>
+ <div class="story">
+  <div class="st"><div class="w d">Minimal.</div><p>A short, honest menu. No fuss, no gimmicks. Just the things we know how to make well.</p></div>
+  <div class="st k"><div class="w d">Strong.</div><p>Tea boiled hard with fresh milk until it's bold, golden and properly sweet. The way chai should taste.</p></div>
+  <div class="st h"><div class="w d">Malabar.</div><p>Biriyani, ghee rice, porotta and alfaham with the flavours of the Kerala coast, and Arabian hospitality on the side.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="counter">
+  <div class="sh"><h2 class="d">The chai counter</h2><p class="lede">Hot drinks from AED 1. Pull up a chair or take one to go.</p></div>
+  <div class="cups" id="cups"></div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="sh"><h2 class="d">The menu</h2><p class="lede">Everything we serve, priced in AED. Tap a section or search for a dish.</p></div>
+ <div class="menu">
+  <aside class="side">
+   <input class="search" id="q" type="search" placeholder="Search the menu" aria-label="Search the menu">
+   <div class="cats" id="cats"></div>
+  </aside>
+  <div class="board" id="board"></div>
+ </div>
+ <p class="mnote">Prices in AED, as shown on the in-store menu. Subject to change.</p>
+</section>
+
+<section id="visit">
+ <div class="sh"><h2 class="d">Come say hi</h2><p class="lede">Behind Day to Day (Abu Shagara Branch), Hay Al Qasimiah, Sharjah.</p></div>
+ <div class="visit">
+  <div class="box"><h3>Opening hours</h3><table id="hrs"></table></div>
+  <div class="box">
+   <h3>Address</h3>
+   <p class="addr">Behind Day to Day, Abu Shagara<small>89PR+FPG, Bu Shaghara, Hay Al Qasimiah, Sharjah, UAE</small></p>
+   <iframe loading="lazy" title="Qaf Chai on Google Maps" src="https://www.google.com/maps?q=25.3361674,55.3918411&z=17&output=embed"></iframe>
+   <div class="btns">
+    <a class="btn" href="https://maps.app.goo.gl/xA8XQtkWfXU6DT98A" target="_blank" rel="noopener">Open in Google Maps</a>
+    <a class="btn o" href="tel:+971526575773">Call +971 52 657 5773</a>
+   </div>
+   <p class="pay">We accept cards and contactless (NFC) payments.</p>
+  </div>
+ </div>
+</section>
+
+<div class="close">
+ <div><h2 class="d">Chai?<br>Qaf Chai.</h2><p>Some questions have only one answer. Find us behind Day to Day, Abu Shagara, every day from noon to midnight.</p></div>
+ <a class="btn" href="https://www.instagram.com/qafchai/" target="_blank" rel="noopener">Follow @qafchai</a>
+</div>
+
+</main>
+
+<footer><div class="wrap">
+ <div><b style="color:var(--ink)">Qaf Chai</b> &middot; Behind Day to Day, Abu Shagara, Sharjah &middot; <a href="tel:+971526575773">+971 52 657 5773</a></div>
+ <div>Concept demo by <a href="https://bunkwise.in" target="_blank" rel="noopener">Bunkwise Technologies</a></div>
+</div></footer>
+
+<div class="mbar"><a href="https://maps.app.goo.gl/xA8XQtkWfXU6DT98A" target="_blank" rel="noopener">Directions</a><a href="tel:+971526575773">Call now</a></div>
+
+<script>
+var MENU=[
+ ["Tea & Hot Drinks","Hot",[["Fresh Milk Tea","2"],["Black Tea","1"],["Coffee","3"],["Black Coffee","2"],["Horlicks","3"],["Boost","3"]]],
+ ["Lunch","Rice & curry",[["Chicken Biriyani (Full)","13"],["Chicken Biriyani (Half)","10"],["Mutton Biriyani","18"],["Ghee Rice with Chicken Curry","12"],["Ghee Rice","7"],["Chicken 65","16"],["Chilli Chicken","16"],["Honey Chicken","18"]]],
+ ["Fried Rice","Wok",[["Chicken Fried Rice","15"],["Veg Fried Rice","11"],["Egg Fried Rice","12"],["Mixed Fried Rice","18"]]],
+ ["Noodles","Wok",[["Chicken Noodles","14"],["Egg Noodles","12"],["Mixed Noodles","16"]]],
+ ["Burgers & Sandwiches","Quick bites",[["Chicken Burger","8"],["Beef Burger","10"],["Zinger Burger","12"],["Club Sandwich","15"]]],
+ ["Porotta Specials","Malabar",[["Francisco","8"],["Chilli Chicken Porotta","8"],["Hotdog Porotta","5"],["Boiled Egg Porotta","3"],["Omelette Porotta","4"]]],
+ ["Fresh Juices","Cold",[["Mango","8"],["Avocado","8"],["Chickoo","8"],["Banana Shake","8"],["Tender Coconut","8"],["Watermelon","8"],["Orange","8"],["Banana Strawberry","10"]]],
+ ["Grill & Charcoal","From the coals",[["Full Grill","30"],["Half Grill","18"],["Peri Peri Alfaham (Half / Full)","25 / 40"],["Chilli Alfaham (Half / Full)","25 / 40"]]]
+];
+function $(i){return document.getElementById(i)}
+function slug(s){return 'm-'+s.toLowerCase().replace(/[^a-z]+/g,'-')}
+
+$('cups').innerHTML=MENU[0][2].map(function(i){return '<div class="cup"><div class="pr"><sub>AED</sub>'+i[1]+'</div><b>'+i[0]+'</b></div>'}).join('');
+
+function draw(f){
+  f=(f||'').trim().toLowerCase(); var any=false;
+  $('board').innerHTML=MENU.map(function(g){
+    var rows=g[2].filter(function(i){return !f||i[0].toLowerCase().indexOf(f)>-1||g[0].toLowerCase().indexOf(f)>-1});
+    if(!rows.length)return ''; any=true;
+    return '<div class="grp" id="'+slug(g[0])+'"><h3>'+g[0]+'<small>'+g[1]+'</small></h3><div class="rows">'+rows.map(function(i){
+      return '<div class="row"><span class="nm">'+i[0]+'</span><span class="dots"></span><span class="p"><sub>AED</sub>'+i[1]+'</span></div>'}).join('')+'</div></div>'}).join('')+
+    '<div class="empty" style="display:'+(any?'none':'block')+'">No dishes match &ldquo;'+f.replace(/</g,'')+'&rdquo;.</div>';
+}
+draw();
+$('cats').innerHTML=MENU.map(function(g){return '<button class="cat" data-t="'+slug(g[0])+'">'+g[0]+'<span>'+g[2].length+'</span></button>'}).join('');
+document.querySelectorAll('.cat').forEach(function(b){b.onclick=function(){
+  $('q').value='';draw();
+  document.querySelectorAll('.cat').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var el=$(b.dataset.t); var off=window.innerWidth<=860?150:100;
+  window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-off,behavior:'smooth'});
+  b.scrollIntoView({block:'nearest',inline:'center'});
+}});
+$('q').oninput=function(){draw(this.value)};
+
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dubai'})),d=n.getDay(),h=n.getHours();
+$('hrs').innerHTML=D.slice(1).concat('Sunday').map(function(x){return '<tr class="'+(D[d]===x?'today':'')+'"><td>'+x+'</td><td>12 PM &ndash; 12 AM</td></tr>'}).join('');
+var open=h>=12; $('sq').classList.toggle('on',open);
+$('st').textContent=open?'Open now, until midnight':'Closed, opens at 12 PM';
+
+var nv=$('nv');$('bg').onclick=function(){nv.classList.toggle('open')};
+nv.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nv.classList.remove('open')})});
+</script>
+</body>
+</html>
