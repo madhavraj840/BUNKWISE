@@ -104,6 +104,7 @@ h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.2; font-weight: 600; le
 a.tag-active { text-decoration: none; cursor: pointer; transition: background .15s; }
 a.tag-active:hover { background: #155c35; border-color: #155c35; }
 .tag-progress { background: var(--brand); border-color: var(--brand); color: var(--ink); }
+a.tag-paused, a.tag-paused:hover { background: var(--brand); border-color: var(--brand); color: var(--ink); }
 
 .split { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
 .role { color: var(--ink-3); }
