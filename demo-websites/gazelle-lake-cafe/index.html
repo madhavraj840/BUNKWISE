@@ -3,261 +3,364 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gazelle Lake Cafe</title>
-<meta name="claude:search" content="A demo website for a specialty coffee and food cafe with takeaway and drive-thru service. Visitors browse a photo menu by category with prices, see current offers, a photo gallery, opening hours and ways to order. It is styled in the brand's orange and deep espresso colours with an elegant serif, like a modern cafe landing page.">
+<meta name="claude:search" content="A demo website for a specialty coffee and food cafe with takeaway and drive-thru service. Visitors browse and search a photo menu with prices, add items to an order basket and send it by WhatsApp, see offers, a photo gallery, opening hours and answers to common questions. It is styled in the brand's orange and deep espresso colours, like a polished cafe landing page with online ordering.">
+<meta name="description" content="Specialty coffee, matcha and a full kitchen at our drive-thru in Bani Yas, Abu Dhabi. Open daily 8 AM to 1 AM. Order on WhatsApp, Talabat or Beanz.">
+<meta property="og:title" content="Gazelle Lake Cafe | غزال ليك كافيه">
+<meta property="og:description" content="Specialty coffee and a full kitchen at our drive-thru in Bani Yas, Abu Dhabi. Open daily 8 AM to 1 AM.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24150d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&family=Tajawal:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--or:#d9661f;--orD:#b9531a;--esp:#24150d;--peach:light-dark(#f6e3cd,#1b110b);--sand:light-dark(#fbf3ea,#140d08);--ink:light-dark(#2b1a10,#f4e6d6);--mut:light-dark(#7a5e4a,#c3a88f);--card:light-dark(#fff,#221710);--line:light-dark(#ead6bf,#3a291d)}
+:root{color-scheme:light dark;interpolate-size:allow-keywords;
+--or:light-dark(#d4601b,#e8915a);--orInk:light-dark(#a8460f,#f0a674);--esp:#24150d;--esp2:#2f1d12;--esp3:#3b2619;
+--bg:light-dark(#ffffff,#1a110b);--peach:light-dark(#f8e6d2,#24170f);--ink:light-dark(#2b1a10,#f4e6d6);--mut:light-dark(#6b4f3c,#c9ae95);
+--line:light-dark(rgb(60 30 10/.12),rgb(255 230 200/.12));--surf:light-dark(#ffffff,#2b1d14);
+--out:cubic-bezier(.32,.72,0,1);--io:cubic-bezier(.77,0,.175,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
-h2{font-size:clamp(32px,5vw,50px)}
-img{display:block;max-width:100%}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,1.2rem + 3vw,3.25rem);margin-bottom:12px}
+p{text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:.2em}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-.ar{font-family:Tajawal,sans-serif;direction:rtl}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible{outline:3px solid #f6b27a;outline-offset:3px}
-.b-or{background:var(--or);color:#fff}.b-or:hover{background:var(--orD)}
-.b-ghost{border-color:currentColor}
-.kick{font-weight:700;color:var(--or);margin:0 0 10px}
+.lede{color:var(--mut);font-size:17px;max-width:60ch;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:scale 150ms ease-out,background-color 150ms ease-out}
+.btn:active{scale:.97}
+.b-or{background:var(--or);color:#fff}.b-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover){.b-or:hover{background:var(--orInk)}.b-ghost:hover{background:rgb(255 255 255/.08)}}
+:focus-visible{outline:3px solid #f3a165;outline-offset:3px;border-radius:8px}
+.tn{font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:20;background:var(--esp);color:#f6ead8;border-bottom:1px solid #3d2719}
-nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
-nav .logo img{height:50px;width:auto}
-nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
-nav ul a{text-decoration:none;font-weight:500;opacity:.85}nav ul a:hover{opacity:1;color:#f6b27a}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-@media(max-width:760px){nav ul{display:none}nav .btn{margin-left:auto}}
+nav{position:sticky;top:0;z-index:30;background:var(--esp);color:#f6ead8;padding-top:env(safe-area-inset-top)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:72px}
+nav .logo{display:flex;min-height:44px;align-items:center}nav .logo img{height:52px;width:auto}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:#e6d3bf;font-weight:500}
+@media (hover:hover){nav ul a:hover{color:#fff}}
+.status{font-size:14px;color:#cfb89f;white-space:nowrap}.status b{color:#9fd8a8;font-weight:700}.status b.closed{color:#f3a165}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+.count{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#fff;color:#a8460f;font-size:13px}
+@media(max-width:900px){nav ul,.status{display:none}nav .btn{margin-left:auto}}
 </style>
-<nav>
+<nav aria-label="Main">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Gazelle Lake Cafe home"><img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee"></a>
+    <a class="logo" href="#top" aria-label="Gazelle Lake Cafe, back to top"><img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee" width="700" height="547"></a>
     <ul><li><a href="#menu">Menu</a></li><li><a href="#offers">Offers</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#visit">Visit</a></li></ul>
-    <a class="btn b-or" href="https://wa.me/971542204664">Order on WhatsApp</a>
+    <span class="status" id="status">Daily 8 AM to 1 AM</span>
+    <button class="btn b-or" id="navOrder" type="button">Your order <span class="count tn" id="navCount">0</span></button>
   </div>
 </nav>
 
 <style>
-.hero{background:var(--esp);color:#f6ead8;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:calc(100svh - 68px);max-height:860px}
-.hero .txt{padding:clamp(40px,7vw,96px) clamp(16px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:22px}
-.hero h1{font-size:clamp(42px,6.4vw,84px)}
+.hero{position:relative;background:var(--esp);color:#f6ead8;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(calc(100svh - 72px),860px);overflow:hidden;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:overlay;z-index:2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .txt{position:relative;z-index:3;padding:clamp(48px,7vw,104px) clamp(16px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:24px;background:linear-gradient(160deg in oklch,#2c190e,#24150d 55%,#3a1e0e)}
+.hero .ar{font:500 clamp(22px,2.4vw,28px) Tajawal,sans-serif;color:#e9c9a6;margin:0}
+.hero h1{font-size:clamp(2.6rem,1.4rem + 4.6vw,5.2rem);line-height:1.04;max-width:12ch}
 .hero h1 span{color:#f08a45}
-.hero .ar{font-size:clamp(22px,2.6vw,30px);color:#e9c9a6;margin:0;text-align:left}
-.hero p.lead{font-size:18px;max-width:46ch;color:#e6d3bf;margin:0}
-.facts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:4px 0 0;list-style:none}
-.facts li{border:1px solid #5a3a26;border-radius:999px;padding:7px 14px;font-size:14px;color:#f1dcc6}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .pic{position:relative;overflow:hidden}
-.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.hero .tag{position:absolute;left:20px;bottom:20px;background:var(--or);color:#fff;border-radius:16px;padding:12px 16px;font-weight:700;line-height:1.3;max-width:240px}
-.hero .tag small{display:block;font-weight:500;opacity:.9}
-@media(max-width:860px){.hero{grid-template-columns:1fr;max-height:none}.hero .pic{height:62vw;min-height:320px;order:-1}}
+.hero p.lead{font-size:18px;line-height:1.6;max-width:44ch;color:#e6d3bf;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta .big{min-height:60px;padding:0 32px;font-size:19px}
+.hero .meta{font-size:15px;color:#cfb89f;margin:0}
+.hero .pic{position:relative;z-index:1;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;scale:1.04;translate:var(--px,0) var(--py,0);transition:translate 400ms var(--out);will-change:transform}
+.in{animation:rise 500ms var(--out) both}
+@keyframes rise{from{opacity:0;translate:0 10px}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{height:58vw;min-height:300px;order:-1}}
 </style>
 <header class="hero" id="top">
   <div class="txt">
-    <p class="ar">غزال ليك كافيه</p>
-    <h1>Crafted coffee.<br><span>Delicious bites.</span></h1>
-    <p class="lead">Specialty coffee, matcha and a full kitchen of burgers, croissants and desserts, served fresh in our gazelle cups. Drive up in Bani Yas, order, and keep going.</p>
-    <ul class="facts"><li>Bani Yas, Abu Dhabi</li><li>Takeaway &amp; drive-thru</li><li>Daily 8 AM – 1 AM</li></ul>
-    <div class="cta"><a class="btn b-or" href="#menu">See the menu</a><a class="btn b-ghost" href="https://wa.me/971542204664">WhatsApp +971 54 220 4664</a></div>
+    <p class="ar in" lang="ar" dir="rtl" style="align-self:flex-start">غزال ليك كافيه</p>
+    <h1 class="in">Crafted coffee, <span>delicious bites</span></h1>
+    <p class="lead in" style="animation-delay:220ms">Specialty coffee, matcha and a full kitchen, made to order at our drive-thru in Bani Yas. Pull up, and we bring it to your car.</p>
+    <div class="cta in" style="animation-delay:300ms">
+      <a class="btn b-or big" href="#menu">Build your order</a>
+      <a class="btn b-ghost" href="tel:+971542204664">Call +971 54 220 4664</a>
+    </div>
+    <p class="meta in" style="animation-delay:340ms" id="heroMeta">Bani Yas East 2, Abu Dhabi. Open every day, 8 AM to 1 AM.</p>
   </div>
-  <div class="pic"><img src="img/photos/hero.jpg" alt="Espresso pouring into two orange Gazelle Lake cups">
-    <div class="tag">Opening soon in Shamkha<small>Our second Abu Dhabi branch</small></div></div>
+  <div class="pic" id="heroPic"><img src="img/photos/hero.jpg" alt="Espresso pouring into two orange Gazelle Lake cups" width="1050" height="1400" fetchpriority="high"></div>
 </header>
 
 <style>
-.strip{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap}
-.strip .row{display:inline-flex;gap:44px;padding:16px 0;font-family:Marcellus,serif;font-size:22px;animation:slide 36s linear infinite}
-.strip .row span::after{content:"✦";margin-left:44px;opacity:.6;font-size:14px;vertical-align:middle}
-@keyframes slide{to{transform:translateX(-50%)}}
+.how{padding:clamp(72px,10vw,128px) 0;overflow-x:clip}
+.how .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.how .ph{position:relative}
+.how .ph img{border-radius:28px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.how .ph img+img{position:absolute;width:42%;right:-6%;bottom:-8%;aspect-ratio:3/4;border:8px solid var(--bg);border-radius:30px;box-shadow:0 2px 4px rgb(60 30 10/.08),0 12px 32px rgb(60 30 10/.16)}
+.steps{list-style:none;margin:36px 0 0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.steps li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:0 0 28px}
+.steps li:last-child{padding:0}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--or);color:#fff}
+.dot svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.steps h3{font-size:24px;margin:6px 0 4px}.steps p{margin:0;color:var(--mut)}
+@media(max-width:860px){.how .g{grid-template-columns:1fr}.how .ph{margin-bottom:40px}.how .ph img+img{right:-2%;width:44%}}
 </style>
-<div class="strip" aria-hidden="true"><div class="row" id="strip"></div></div>
-
-<style>
-.how{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
-.how .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:44px}
-.how .head p{color:var(--mut);margin:0;font-size:17px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.steps figure{margin:0;background:var(--card);border-radius:22px;overflow:hidden;border:1px solid var(--line)}
-.steps img{aspect-ratio:4/5;width:100%;object-fit:cover}
-.steps figcaption{padding:20px 22px 24px}
-.steps h3{font-size:26px;margin-bottom:6px}
-.steps p{margin:0;color:var(--mut)}
-@media(max-width:860px){.how .head{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.steps img{aspect-ratio:16/11}}
-</style>
-<section class="how">
-  <div class="wrap">
-    <div class="head">
-      <div><p class="kick">The Gazelle Lake way</p><h2>Good coffee.<br>Better days.</h2></div>
-      <p>A home-grown Abu Dhabi cafe with a menu far bigger than its window: V60 pour-overs and saffron piccolos, camel burgers and truffle pasta, banana pudding and crepes. Everything is made to order and handed to you hot, iced or boxed.</p>
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap g">
+    <div class="ph">
+      <img src="img/photos/drive.jpg" alt="Two Gazelle Lake coffees handed through a car window, Abu Dhabi skyline behind" width="1062" height="1400" loading="lazy">
+      <img src="img/photos/carhop.jpg" alt="A tray of drinks and dessert served to a car at the drive-thru" width="787" height="1400" loading="lazy">
     </div>
-    <div class="steps">
-      <figure><img src="img/photos/drive.jpg" alt="Two Gazelle Lake coffees handed through a car window with the Abu Dhabi skyline behind" loading="lazy"><figcaption><h3>Drive up</h3><p>Pull in at Bani Yas East 2. Quick drive-thru service so you can take your order and carry on.</p></figcaption></figure>
-      <figure><img src="img/photos/pour.jpg" alt="Barista pouring a V60 into a Gazelle Lake cup" loading="lazy"><figcaption><h3>Brewed to order</h3><p>Specialty beans from Ethiopia, Brazil and El Salvador, pulled as espresso or slow-poured through a V60.</p></figcaption></figure>
-      <figure><img src="img/photos/cupfood.jpg" alt="A Gazelle Lake dessert cup topped with crumble" loading="lazy"><figcaption><h3>Stay for a bite</h3><p>Breakfast croissants, burgers, shrimp, noodles, salads and desserts, all packed to travel well.</p></figcaption></figure>
+    <div>
+      <h2 id="how-h">Your order, brought to the car</h2>
+      <p class="lede">Gazelle Lake is takeaway and drive-thru only. There's no queue at a counter and no table to find.</p>
+      <ol class="steps">
+        <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><div><h3>Pick from the menu</h3><p>Choose below and send it to us on WhatsApp, or order on Talabat, Beanz, Keeta or Careem.</p></div></li>
+        <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><h3>Pull up in Bani Yas</h3><p>Find us at Bani Yas East 2, any time between 8 AM and 1 AM.</p></div></li>
+        <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l4.5 4.5L19 7"/></svg></span><div><h3>We bring it out</h3><p>Hot, iced or boxed, handed straight through your window.</p></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
 <style>
-.sig{background:var(--esp);color:#f6ead8;padding:clamp(64px,9vw,110px) 0}
-.sig .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-.sig .kick{color:#f08a45}
+.fav{background:var(--esp);color:#f6ead8;padding:clamp(72px,10vw,120px) 0}
+.fav .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.fav .lede{color:#cfb89f}
 .arrows{display:flex;gap:10px}
-.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid #6a4630;background:transparent;color:#f6ead8;font-size:20px;cursor:pointer}
-.arrows button:hover{background:var(--or);border-color:var(--or)}
-.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.rail article{flex:0 0 min(300px,78vw);scroll-snap-align:start;background:#f2dcc3;color:#2b1a10;border-radius:22px;overflow:hidden}
-.rail img{width:100%;aspect-ratio:1;object-fit:cover}
-.rail div{padding:16px 20px 20px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.rail h3{font-size:22px}.rail b{color:var(--orD);white-space:nowrap}
-.rail p{margin:0 20px 20px;font-size:15px;color:#6d513e}
+.arrows button{width:48px;height:48px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1px rgb(255 230 200/.25);background:transparent;color:#f6ead8;cursor:pointer;display:grid;place-items:center;transition:scale 150ms ease-out}
+.arrows button:active{scale:.97}
+.arrows svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+@media (hover:hover){.arrows button:hover{background:rgb(255 230 200/.1)}}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 16px;scrollbar-width:none;mask:linear-gradient(90deg,#000 85%,#0000)}
+.rail::-webkit-scrollbar{display:none}
+.rail article{flex:0 0 min(290px,76vw);scroll-snap-align:start;background:var(--esp2);border-radius:24px;padding:10px;display:flex;flex-direction:column}
+.rail img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.rail .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 10px 4px}
+.rail h3{font-size:21px}
+.rail p{margin:0;padding:0 10px 14px;font-size:15px;color:#cfb89f;flex:1}
+.rail .add{margin:0 10px 10px}
+.price{white-space:nowrap;font-weight:700;color:#f3a165;font-variant-numeric:tabular-nums}.price small{font-size:.75em;font-weight:500;margin-left:3px;opacity:.85}
 </style>
-<section class="sig" aria-labelledby="sig-h">
+<section class="fav" aria-labelledby="fav-h">
   <div class="wrap">
-    <div class="top"><div><p class="kick">House signatures</p><h2 id="sig-h">What Bani Yas orders</h2></div>
-      <div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
-    <div class="rail" id="rail" tabindex="0" aria-label="Signature items"></div>
+    <div class="top"><div><h2 id="fav-h">House favourites</h2><p class="lede">The drinks and plates that carry the Gazelle Lake name.</p></div>
+      <div class="arrows"><button id="prev" type="button" aria-label="Previous favourites"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button id="next" type="button" aria-label="Next favourites"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="House favourites, scroll sideways"></div>
   </div>
 </section>
 
 <style>
-.menu{background:var(--peach);padding:clamp(64px,9vw,120px) 0}
-.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.menu .top p{color:var(--mut);margin:0;max-width:40ch}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:18px}
-.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--or);border-color:var(--or);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
-.item{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.item img{width:100%;aspect-ratio:1;object-fit:cover;background:#f3d4b2}
-.item div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
-.item h3{font-size:19px;line-height:1.2}
-.item small{color:var(--mut);font-size:13px;line-height:1.4}
-.item b{margin-top:auto;padding-top:6px;color:var(--or)}
-@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item h3{font-size:16px}.item div{padding:10px 12px 12px}}
+.menu{background:var(--peach);padding:clamp(72px,10vw,128px) 0}
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.search{position:relative;width:min(340px,100%)}
+.search label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.search input{width:100%;min-height:48px;border-radius:999px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--surf);color:var(--ink);font:16px Manrope,sans-serif;padding:0 44px 0 18px}
+.search button{position:absolute;right:2px;bottom:2px;width:44px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer;font-size:20px;display:none}
+.tabs{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px;margin-bottom:28px;background:var(--surf);border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);width:max-content;max-width:100%}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{position:relative;z-index:1;flex:none;display:inline-grid;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:none;color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;white-space:nowrap;align-items:center}
+.tabs button>span,.tabs button::after{grid-area:1/1}
+.tabs button::after{content:attr(data-text);font-weight:700;visibility:hidden;height:0}
+.tabs button[aria-selected=true]{color:#fff;font-weight:700}
+.pill{position:absolute;z-index:0;top:4px;height:calc(100% - 8px);border-radius:999px;background:var(--or);transition:translate 220ms var(--io),width 220ms var(--io)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:36px 22px}
+.item{display:flex;flex-direction:column;gap:4px}
+.item .im{position:relative;border-radius:20px;overflow:hidden;background:#f0c9a3;margin-bottom:10px}
+.item img{width:100%;aspect-ratio:1;object-fit:cover;transition:scale 150ms ease-out}
+@media (hover:hover){.item:hover img{scale:1.02}}
+.item h3{font-size:19px;line-height:1.25}
+.item .d{font-size:14px;color:var(--mut);line-height:1.45;hyphens:auto}
+.item .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:6px}
+.item .price{color:var(--orInk)}
+.add{position:relative;display:inline-grid;place-items:center;min-height:44px;min-width:92px;padding:0 16px;border-radius:999px;border:0;background:var(--esp);color:#f6ead8;font:700 14px Manrope,sans-serif;cursor:pointer;transition:scale 150ms ease-out,background-color 200ms ease-out}
+.add:active{scale:.97}
+.add>span{grid-area:1/1;transition:opacity 200ms ease-out,filter 200ms ease-out,scale 200ms ease-out}
+.add .b{opacity:0;filter:blur(4px);scale:.9}
+.add.done{background:#2f7a45}.add.done .a{opacity:0;filter:blur(4px);scale:.9}.add.done .b{opacity:1;filter:none;scale:1}
+.add{background:light-dark(var(--esp),#4a3020)}.rail .add{background:var(--or);color:#fff}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--mut)}
+.empty button{margin-top:12px}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.item h3{font-size:16px}.add{min-width:0;width:100%}.item .row{flex-direction:column;align-items:stretch;gap:8px}}
 </style>
 <section class="menu" id="menu" aria-labelledby="menu-h">
   <div class="wrap">
-    <div class="top"><div><p class="kick">Full menu</p><h2 id="menu-h">From first cup to late-night crepe</h2></div><p>Prices in AED. Every drink and dish is photographed as it's served.</p></div>
-    <div class="tabs" role="tablist" id="tabs"></div>
-    <div class="grid" id="grid" role="tabpanel"></div>
+    <div class="mhead">
+      <div><h2 id="menu-h">The full menu</h2><p class="lede">Every item is photographed as it's served. Prices in UAE dirhams.</p></div>
+      <div class="search"><label for="q">Search the menu</label><input id="q" type="search" placeholder="Try saffron, shrimp or crepe" autocomplete="off"><button id="qClear" type="button" aria-label="Clear search">×</button></div>
+    </div>
+    <div class="tabs" role="tablist" id="tabs" aria-label="Menu categories"><span class="pill" id="pill" aria-hidden="true"></span></div>
+    <div class="grid" id="grid" role="tabpanel" aria-live="polite"></div>
   </div>
 </section>
 
 <style>
-.offers{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
-.offers h2{margin-bottom:36px}
-.ofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.of{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
-.of img{width:100%;aspect-ratio:1;object-fit:cover}
-.of div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
-.of h3{font-size:26px}
-.of .price{font-family:Marcellus,serif;font-size:40px;color:var(--or);line-height:1}
-.of .price s{font-size:20px;color:var(--mut);margin-left:8px}
+.offers{padding:clamp(72px,10vw,128px) 0}
+.ofs{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-top:36px}
+.of{border-radius:28px;overflow:hidden;background:var(--peach);display:flex;flex-direction:column}
+.of img{width:100%;object-fit:cover;aspect-ratio:1}
+.of .b{padding:24px 28px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.of h3{font-size:28px}
+.of .p{display:flex;align-items:baseline;gap:10px;font-family:Marcellus,serif;font-size:44px;line-height:1;color:var(--orInk)}
+.of .p s{font:500 18px Manrope,sans-serif;color:var(--mut)}
+.of .p small{font:500 16px Manrope,sans-serif}
 .of p{margin:0;color:var(--mut)}
-.note{font-size:13px;color:var(--mut);margin:18px 0 0}
-@media(max-width:860px){.ofs{grid-template-columns:1fr}.of img{aspect-ratio:16/10}}
+.of .btn{align-self:flex-start;margin-top:8px}
+.side{display:grid;gap:24px}
+.side .of{flex-direction:row}
+.side .of img{width:42%;aspect-ratio:auto;align-self:stretch}
+.side .of h3{font-size:22px}.side .of .p{font-size:34px}
+.main-of{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.main-of img{aspect-ratio:auto;height:100%}
+.main-of .b{justify-content:center;padding:36px}
+.note{font-size:14px;color:var(--mut);margin:20px 0 0}
+@media(max-width:960px){.ofs{grid-template-columns:1fr}.main-of{grid-template-columns:1fr}.main-of img{aspect-ratio:1}}
+@media(max-width:520px){.side .of{flex-direction:column}.side .of img{width:100%;aspect-ratio:16/10}}
 </style>
 <section class="offers" id="offers" aria-labelledby="of-h">
   <div class="wrap">
-    <p class="kick">Offers</p><h2 id="of-h">Worth the stop</h2>
+    <h2 id="of-h">Offers this season</h2>
+    <p class="lede">Three ways to spend less on the coffee you already drink.</p>
     <div class="ofs">
-      <article class="of"><img src="img/photos/breakfast.jpg" alt="Breakfast combo: Spanish coffee with a cheese croissant" loading="lazy"><div><h3>Breakfast combo</h3><span class="price">37 AED<s>45</s></span><p>Smooth Spanish coffee with a fresh, flaky cheese croissant. Start the day right.</p></div></article>
-      <article class="of"><img src="img/photos/combo36.jpg" alt="V60 coffee with sea salt cookies" loading="lazy"><div><h3>V60 &amp; sea salt cookies</h3><span class="price">36 AED</span><p>Ethiopian V60, hot or iced, with our sea salt cookies. The week's pairing.</p></div></article>
-      <article class="of"><img src="img/photos/founding.jpg" alt="Founding member card with a Gazelle Lake cup" loading="lazy"><div><h3>Founding member</h3><span class="price">150 AED</span><p>Pay once and get 30% off for three full months. Limited to the first 50 members.</p></div></article>
+      <article class="of main-of"><img src="img/photos/breakfast.jpg" alt="Breakfast combo poster: Spanish coffee with a cheese croissant for 37 AED" width="1400" height="1400" loading="lazy">
+        <div class="b"><h3>Breakfast combo</h3><span class="p tn">37<small>AED</small><s>45 AED</s></span><p>A smooth Spanish coffee with a fresh, flaky cheese croissant. You save 8 AED on the pair.</p><button class="btn b-or add-combo" type="button" data-id="combo">Add the combo</button></div></article>
+      <div class="side">
+        <article class="of"><img src="img/photos/combo36.jpg" alt="V60 coffee with sea salt cookies" width="480" height="623" loading="lazy"><div class="b"><h3>V60 with sea salt cookies</h3><span class="p tn">36<small>AED</small></span><p>Ethiopian V60, hot or iced, with our sea salt cookies.</p></div></article>
+        <article class="of"><img src="img/photos/founding.jpg" alt="Founding member card next to a Gazelle Lake cup" width="1254" height="1254" loading="lazy"><div class="b"><h3>Founding member</h3><span class="p tn">150<small>AED</small></span><p>Pay once, then get 30% off every order for three full months. Open to the first 50 people.</p></div></article>
+      </div>
     </div>
-    <p class="note">Offers shown as posted on the cafe's Instagram; confirm current terms when ordering.</p>
+    <p class="note">Offers as posted on the cafe's Instagram. Ask on WhatsApp to confirm current terms.</p>
   </div>
 </section>
 
 <style>
-.gal{background:var(--esp);padding:clamp(64px,9vw,110px) 0;color:#f6ead8}
-.gal .kick{color:#f08a45}
-.gal h2{margin-bottom:34px}
-.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,19vw,250px);gap:14px;grid-auto-flow:dense}
-.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px}
-.mosaic .t{grid-row:span 2}.mosaic .w{grid-column:span 2}
-@media(max-width:700px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw}.mosaic .w{grid-column:span 2}}
+.gal{background:var(--esp);color:#f6ead8;padding:clamp(72px,10vw,120px) 0;position:relative}
+.gal .lede{color:#cfb89f}
+.acc{display:flex;gap:12px;height:clamp(380px,44vw,560px);margin-top:36px}
+.acc a{position:relative;flex:1 1 0;border-radius:22px;overflow:hidden;transition:flex-grow 300ms var(--io);outline-offset:4px}
+.acc a.on{flex-grow:4}
+.acc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acc span{position:absolute;left:16px;right:16px;bottom:14px;color:#fff;font-weight:700;font-size:15px;text-shadow:0 1px 12px rgb(20 10 5/.6);opacity:0;transition:opacity 200ms ease-out}
+.acc a.on span{opacity:1}
+@media(max-width:760px){.acc{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;scrollbar-width:none;mask:linear-gradient(90deg,#000 85%,#0000)}.acc a,.acc a.on{flex:0 0 72vw;aspect-ratio:3/4;scroll-snap-align:start}.acc span{opacity:1}}
 </style>
 <section class="gal" id="gallery" aria-labelledby="g-h">
   <div class="wrap">
-    <p class="kick">@gazellelakecafe</p><h2 id="g-h">Savour the moment</h2>
-    <div class="mosaic" id="mosaic"></div>
+    <h2 id="g-h">From @gazellelakecafe</h2>
+    <p class="lede">Hover or tap through a few favourites from the feed.</p>
+    <div class="acc" id="acc"></div>
   </div>
 </section>
 
 <style>
 .soon{background:var(--or);color:#fff}
-.soon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
-.soon img{border-radius:24px;width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 30px 60px -30px #0007}
-.soon p{font-size:18px;max-width:44ch}
-.soon .btn{background:#fff;color:var(--orD)}
+.soon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:clamp(64px,8vw,104px);padding-bottom:clamp(64px,8vw,104px)}
+.soon img{border-radius:28px;width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 4px 8px rgb(120 40 0/.18),0 28px 56px -12px rgb(120 40 0/.45)}
+.soon p{font-size:18px;max-width:44ch;margin:0 0 28px}
+.soon .btn{background:#fff;color:#a8460f}
 @media(max-width:760px){.soon .wrap{grid-template-columns:1fr}}
 </style>
 <section class="soon" aria-labelledby="s-h">
   <div class="wrap">
-    <div><p style="font-weight:700;margin:0 0 10px">New branch</p><h2 id="s-h">Opening soon in Shamkha</h2>
-      <p>The same cups, coffee and kitchen, closer to home for Shamkha. Follow along for the grand opening date.</p>
+    <div><h2 id="s-h">A second branch is coming to Shamkha</h2>
+      <p>Same cups, same coffee and the same kitchen, closer to home for Shamkha. The opening date is announced on Instagram first.</p>
       <a class="btn" href="https://maps.app.goo.gl/Q8JbJ4gKcJJV68uk6">See the Shamkha location</a></div>
-    <img src="img/photos/shamkha.jpg" alt="Gazelle Lake new branch announcement, opening soon in Shamkha" loading="lazy">
+    <img src="img/photos/shamkha.jpg" alt="Gazelle Lake announcement: opening soon in Shamkha, Abu Dhabi" width="1400" height="1400" loading="lazy">
   </div>
 </section>
 
 <style>
-.visit{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
-.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:start}
-.vg .pic{border-radius:24px;overflow:hidden}.vg .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 26px;margin:28px 0 30px}
-dt{font-weight:700;color:var(--or)}dd{margin:0}
-.apps{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 26px;padding:0;list-style:none}
-.apps li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
-@media(max-width:860px){.vg{grid-template-columns:1fr}.vg .pic{order:2}.vg .pic img{aspect-ratio:16/12}}
+.visit{padding:clamp(72px,10vw,128px) 0}
+.vg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;margin:28px 0 32px}
+dt{font-weight:700}dd{margin:0;color:var(--mut)}
+.apps{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 28px;padding:0;list-style:none}
+.apps li{padding:8px 16px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);font-weight:500;font-size:15px}
+.faq h3{font-size:28px;margin-bottom:8px}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;rotate:45deg;translate:0 -3px;transition:rotate 200ms var(--io)}
+details[open] summary::after{rotate:225deg;translate:0 3px}
+details::details-content{height:0;overflow:clip;transition:height 250ms var(--io),content-visibility 250ms allow-discrete}
+details[open]::details-content{height:auto}
+details p{margin:0 0 20px;color:var(--mut);max-width:60ch}
+@media(max-width:860px){.vg{grid-template-columns:1fr}}
 </style>
 <section class="visit" id="visit" aria-labelledby="v-h">
   <div class="wrap vg">
     <div>
-      <p class="kick">Visit &amp; order</p><h2 id="v-h">Find us in Bani Yas</h2>
+      <h2 id="v-h">Find us in Bani Yas</h2>
       <dl>
-        <dt>Where</dt><dd>Bani Yas East 2, Abu Dhabi, UAE</dd>
-        <dt>Hours</dt><dd>Every day, 8:00 AM – 1:00 AM</dd>
-        <dt>Service</dt><dd>Takeaway and drive-thru. Catering for events on request.</dd>
-        <dt>Call</dt><dd>+971 54 220 4664 (calls &amp; WhatsApp)</dd>
+        <dt>Address</dt><dd>Bani Yas East 2, Abu Dhabi, UAE</dd>
+        <dt>Hours</dt><dd class="tn">Every day, 8:00 AM to 1:00 AM</dd>
+        <dt>Phone</dt><dd class="tn">+971 54 220 4664, calls and WhatsApp</dd>
       </dl>
-      <p style="margin:0;font-weight:700">Also on delivery apps</p>
+      <p style="margin:0;font-weight:700">Also on</p>
       <ul class="apps"><li>Talabat</li><li>Beanz</li><li>Keeta</li><li>Careem</li></ul>
-      <div class="cta"><a class="btn b-or" href="https://wa.me/971542204664">Order on WhatsApp</a><a class="btn b-ghost" href="https://maps.app.goo.gl/RR8e3MvXuCHaMxGn8">Get directions</a></div>
+      <div class="cta"><a class="btn b-or big" href="https://maps.app.goo.gl/RR8e3MvXuCHaMxGn8">Get directions</a><a class="btn b-ghost" href="https://wa.me/971542204664">Message on WhatsApp</a></div>
     </div>
-    <div class="pic"><img src="img/photos/carhop.jpg" alt="A tray of Gazelle Lake drinks served to a car at the drive-thru" loading="lazy"></div>
+    <div class="faq">
+      <h3>Before you visit</h3>
+      <details><summary>Is there seating inside?</summary><p>No. Gazelle Lake is takeaway and drive-thru only, so your order comes to your car or goes home with you.</p></details>
+      <details><summary>Can I order ahead?</summary><p>Yes. Add items to your order on this page and send it on WhatsApp, or order through Talabat, Beanz, Keeta or Careem.</p></details>
+      <details><summary>Do you cater for events?</summary><p>Yes, we cater for gatherings and occasions. Message us on WhatsApp with the date and number of guests.</p></details>
+      <details><summary>Which V60 flavours do you have?</summary><p>Ethiopia Crown, Strawberry, Pineapple, Banana, Raspberry, Vanilla, Tobacco and Black Wolf, at 25 AED each.</p></details>
+    </div>
   </div>
 </section>
 
 <style>
-footer{background:var(--esp);color:#d9c2aa;padding:48px 0 36px;font-size:15px}
+footer{background:var(--esp);color:#d9c2aa;padding:56px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
-footer img{height:84px;width:auto}
-footer ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
-footer a{text-decoration:none}footer a:hover{color:#f08a45}
-footer .fine{flex-basis:100%;border-top:1px solid #3d2719;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#a88e78}
+footer img{height:88px;width:auto}
+footer ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+footer ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;text-decoration:none}
+@media (hover:hover){footer ul a:hover{color:#f3a165}}
+footer .fine{flex-basis:100%;border-top:1px solid rgb(255 230 200/.12);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px;color:#b39c86}
 </style>
 <footer>
   <div class="wrap">
-    <img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee">
+    <img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee" width="700" height="547" loading="lazy">
     <ul><li><a href="https://www.instagram.com/gazellelakecafe/">Instagram</a></li><li><a href="https://www.facebook.com/1335706312955953">Facebook</a></li><li><a href="https://wa.me/971542204664">WhatsApp</a></li></ul>
-    <div class="fine"><span>© 2026 Gazelle Lake Cafe · غزال ليك كافيه</span><span>Demo website by Bunkwise Technologies</span></div>
+    <div class="fine"><span>© 2026 Gazelle Lake Cafe, <span lang="ar">غزال ليك كافيه</span></span><span>Demo website by Bunkwise Technologies</span></div>
   </div>
 </footer>
+
+<style>
+.bar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:min(640px,calc(100% - 24px));translate:-50% 0;background:var(--esp3);color:#f6ead8;border-radius:24px;box-shadow:0 2px 6px rgb(20 10 5/.2),0 18px 40px rgb(20 10 5/.35);transition:translate 250ms var(--out),opacity 250ms var(--out)}
+.bar[hidden]{display:block;translate:-50% calc(100% + 40px);opacity:0;pointer-events:none;transition-duration:200ms}
+.bar .hd{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 20px}
+.bar .sum{flex:1;font-weight:700}.bar .sum small{display:block;font-weight:500;font-size:13px;color:#cfb89f}
+.bar .rv{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#f6ead8;font:500 15px Manrope,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1px rgb(255 230 200/.25)}
+.bar .list{height:0;overflow:clip;transition:height 250ms var(--io)}
+.bar.open .list{height:auto}
+.bar ul{list-style:none;margin:0;padding:4px 20px 6px;max-height:44svh;overflow:auto}
+.bar li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgb(255 230 200/.1)}
+.bar li .n{flex:1}.bar li .pr{color:#f3a165;font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right}
+.q{display:flex;align-items:center;gap:2px}
+.q button{width:44px;height:44px;border:0;border-radius:50%;background:rgb(255 230 200/.08);color:#f6ead8;font-size:20px;cursor:pointer}
+.q span{min-width:1.6em;text-align:center;font-variant-numeric:tabular-nums}
+.bar .ft{padding:6px 20px 16px;font-size:13px;color:#cfb89f;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.bar .ft button{min-height:44px;border:0;background:none;color:#cfb89f;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font:inherit}
+.toast{position:fixed;left:50%;top:calc(88px + env(safe-area-inset-top));z-index:50;translate:-50% 0;display:flex;align-items:center;gap:16px;padding:10px 10px 10px 24px;border-radius:999px;background:var(--surf);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 2px 6px rgb(60 30 10/.1),0 14px 32px rgb(60 30 10/.18);font-weight:500;max-width:calc(100% - 24px);transition:opacity 250ms var(--out),translate 250ms var(--out)}
+.toast[hidden]{display:flex;opacity:0;translate:-50% -12px;pointer-events:none;transition-duration:200ms}
+.toast button{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--peach);color:var(--ink);font:700 14px Manrope,sans-serif;cursor:pointer}
+</style>
+<div class="bar" id="bar" hidden role="region" aria-label="Your order">
+  <div class="hd">
+    <div class="sum" id="sum"></div>
+    <button class="rv" id="rv" type="button" aria-expanded="false" aria-controls="blist">Review</button>
+    <a class="btn b-or" id="send" href="https://wa.me/971542204664">Send on WhatsApp</a>
+  </div>
+  <div class="list" id="blist"><ul id="lines"></ul>
+    <div class="ft"><span>We'll confirm your order and pickup time on WhatsApp.</span><button type="button" id="clear">Clear order</button></div></div>
+</div>
+<div class="toast" id="toast" hidden role="status"><span id="tmsg"></span><button type="button" id="undo">Undo</button></div>
 
 <script>
 {
@@ -265,34 +368,118 @@ const M={
 "Coffee":[["Gazelle Shot",28,32,"Our house signature"],["Cappuccino",23,33],["Espresso Brazil",16,34,"Also Ethiopia or El Salvador"],["Flat White",22,35],["Freddo",20,36],["Spanish Latte",24,37,"Iced"],["Spanish Latte Hot",25,44],["Macchiato",20,38],["Picolo",20,39],["Spanish Picolo",22,46],["Saffron Piccolo",23,47],["Cortado",21,61],["Spanish Cortado",24,40],["Pistachio Latte",26,62],["Pistachio Latte Iced",26,41],["Saffron Latte Hot",24,42],["Saffron Latte Iced",24,43],["Americano",18,45],["Affogato",25,48],["Tonic Espresso",24,50],["Cloudy Espresso",25,63],["V60 Specialty Coffee",25,"pour","Ethiopia Crown, Strawberry, Pineapple, Banana, Raspberry, Vanilla, Tobacco, Black Wolf"]],
 "Matcha & cold":[["Matcha",25,53],["Mango Matcha",30,52],["Cloudy Matcha",30,54],["Pink Matcha",30,55],["Acai Smoothie",32,51],["Chocolate Shake",30,56],["Pistachio Shake",35,57],["Black Killer Mojito",20,58],["Melody Love Mojito",20,59],["Sunrise Passion Mojito",25,60]],
 "Breakfast":[["Plain Croissant",16,64],["Egg Cheese Croissant",22,65],["Scrambled Egg Toast",25,66],["Gazelle Heaven Croissant",35,67],["Scrambled Egg Burger",28,68],["Egg Benedict Croissant",38,69]],
-"Burgers":[["Camel Burger",36,70,"With fries and sauce"],["New York Burger",38,73],["Buffalo Chicken Burger",35,71],["Classic Chicken Burger",30,72],["Truffle Burger Chicken",32,74]],
+"Burgers":[["Camel Burger",36,70,"Served with fries and sauce"],["New York Burger",38,73],["Buffalo Chicken Burger",35,71],["Classic Chicken Burger",30,72],["Truffle Burger Chicken",32,74]],
 "Shrimp & pasta":[["Buffalo Shrimp",38,75],["Crispy Fried Shrimp",30,76],["Dynamite Shrimp",35,77],["Truffle Pasta",35,78],["Penne Pasta",35,79,"Pink, white or red sauce"],["Gazelle Spicy Noodles",38,80],["Creamy Cheese Noodles",35,81]],
 "Salads & fries":[["Chicken Caesar Salad",35,82],["Tropical Shrimp Salad",30,83],["Rocca Salad",28,84],["Truffle Fries",25,85],["Crispy Tender Chicken Fries",30,86],["Chicken Fries",20,87]],
 "Desserts":[["Banana Pudding",25,88],["French Toast",30,90],["Gazelle Cream Toast",20,89],["Peanut Butter Toast",25,91],["Chocolate Crepes",18,92],["Mix Crepe",20,93],["Pistachio Crepe",20,95],["London Chocolate Cake",25,94]]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const src=i=>i==="pour"?"img/photos/pour.jpg":`img/menu/${String(i).padStart(2,"0")}.jpg`;
-const cats=Object.keys(M),tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
-function show(c){
-  tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.c===c));
-  grid.innerHTML=M[c].map(([n,p,i,d])=>`<article class="item"><img src="${src(i)}" alt="${n}" loading="lazy"><div><h3>${n}</h3>${d?`<small>${d}</small>`:""}<b>${p} AED</b></div></article>`).join("");
+const ALL={};const slug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+for(const c in M)for(const [n,p,i,d] of M[c])ALL[slug(n)]={n,p,i,d,c};
+ALL.combo={n:"Breakfast combo (Spanish coffee + cheese croissant)",p:37};
+const $=id=>document.getElementById(id);
+const price=p=>`<span class="price">${p}<small>AED</small></span>`;
+const addBtn=id=>`<button class="add" type="button" data-id="${id}" aria-label="Add ${esc(ALL[id].n)} to order"><span class="a">Add</span><span class="b" aria-hidden="true">Added ✓</span></button>`;
+
+/* order state */
+let cart={};try{cart=JSON.parse(localStorage.getItem("glc-cart")||"{}")||{}}catch(e){cart={}}
+for(const k in cart)if(!ALL[k]||!(cart[k]>0))delete cart[k];
+const save=()=>{try{localStorage.setItem("glc-cart",JSON.stringify(cart))}catch(e){}};
+const bar=$("bar");
+function renderCart(){
+  const ids=Object.keys(cart),n=ids.reduce((s,k)=>s+cart[k],0),t=ids.reduce((s,k)=>s+cart[k]*ALL[k].p,0);
+  $("navCount").textContent=n;
+  bar.hidden=n===0;if(!n){bar.classList.remove("open");$("rv").setAttribute("aria-expanded","false")}
+  $("sum").innerHTML=`<span class="tn">${n} item${n===1?"":"s"}, ${t} AED</span><small>Pay when you collect</small>`;
+  $("lines").innerHTML=ids.map(k=>`<li><span class="n">${esc(ALL[k].n)}</span><span class="q"><button type="button" data-dec="${k}" aria-label="One less ${esc(ALL[k].n)}">−</button><span>${cart[k]}</span><button type="button" data-inc="${k}" aria-label="One more ${esc(ALL[k].n)}">+</button></span><span class="pr">${cart[k]*ALL[k].p} AED</span></li>`).join("");
+  const msg="Hi Gazelle Lake, I'd like to order:\n"+ids.map(k=>`${cart[k]} x ${ALL[k].n} (${cart[k]*ALL[k].p} AED)`).join("\n")+`\nTotal: ${t} AED`;
+  $("send").href="https://wa.me/971542204664?text="+encodeURIComponent(msg);
+  $("send").textContent="Send on WhatsApp";
+  save();
+}
+/* toast: enters 250ms, leaves 200ms, pauses on hover */
+const toast=$("toast");let tTimer,tLeft=0,tStart=0,last=null;
+function hideToast(){toast.hidden=true;clearTimeout(tTimer)}
+function runToast(ms){clearTimeout(tTimer);tStart=Date.now();tLeft=ms;tTimer=setTimeout(hideToast,ms)}
+function showToast(text,undo){$("tmsg").textContent=text;last=undo;toast.hidden=false;runToast(4000)}
+toast.addEventListener("pointerenter",()=>{clearTimeout(tTimer);tLeft-=Date.now()-tStart});
+toast.addEventListener("pointerleave",()=>runToast(Math.max(tLeft,1500)));
+$("undo").onclick=()=>{if(last)last();hideToast()};
+function add(id,btn){
+  cart[id]=(cart[id]||0)+1;renderCart();
+  showToast(`Added ${ALL[id].n}`,()=>{if(cart[id]>1)cart[id]--;else delete cart[id];renderCart()});
+  if(btn&&btn.classList.contains("add")){btn.classList.add("done");clearTimeout(btn._t);btn._t=setTimeout(()=>btn.classList.remove("done"),1400)}
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-id]");if(b){add(b.dataset.id,b);return}
+  const inc=e.target.closest("[data-inc]");if(inc){cart[inc.dataset.inc]++;renderCart();return}
+  const dec=e.target.closest("[data-dec]");if(dec){const k=dec.dataset.dec;if(--cart[k]<=0)delete cart[k];renderCart()}
+});
+$("rv").onclick=()=>{const o=bar.classList.toggle("open");$("rv").setAttribute("aria-expanded",o);$("rv").textContent=o?"Hide":"Review"};
+$("clear").onclick=()=>{const prev={...cart};cart={};renderCart();showToast("Order cleared",()=>{cart=prev;renderCart()})};
+$("navOrder").onclick=()=>{if(Object.keys(cart).length){bar.classList.add("open");$("rv").setAttribute("aria-expanded","true");$("rv").textContent="Hide";$("rv").focus()}else{location.hash="menu"}};
+
+/* menu: tabs (instant swap, pill slides) + search */
+const cats=Object.keys(M),tabs=$("tabs"),grid=$("grid"),pill=$("pill"),q=$("q");
+tabs.insertAdjacentHTML("beforeend",cats.map((c,i)=>`<button role="tab" type="button" id="tab-${i}" data-c="${esc(c)}" data-text="${esc(c)}" aria-selected="false" tabindex="-1"><span>${esc(c)}</span></button>`).join(""));
+let cur;try{cur=localStorage.getItem("glc-tab")}catch(e){}
+if(!cats.includes(cur))cur="Coffee";
+const card=([n,p,i,d])=>{const id=slug(n);return`<article class="item"><div class="im"><img src="${src(i)}" alt="${esc(n)}" width="440" height="440" loading="lazy"></div><h3>${esc(n)}</h3>${d?`<p class="d">${esc(d)}</p>`:""}<div class="row">${price(p)}${addBtn(id)}</div></article>`};
+function movePill(){const b=tabs.querySelector('[aria-selected="true"]');if(!b){pill.style.width="0";return}pill.style.width=b.offsetWidth+"px";pill.style.translate=b.offsetLeft-4+"px 0";pill.style.left="4px"}
+function show(c,focus){
+  cur=c;q.value="";$("qClear").style.display="none";
+  tabs.querySelectorAll("[role=tab]").forEach(b=>{const on=b.dataset.c===c;b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});
+  grid.setAttribute("aria-labelledby","tab-"+cats.indexOf(c));
+  grid.innerHTML=M[c].map(card).join("");movePill();
   try{localStorage.setItem("glc-tab",c)}catch(e){}
 }
-tabs.innerHTML=cats.map(c=>`<button role="tab" data-c="${c}" id="tab-${c.replace(/\W+/g,"-")}">${c} <span style="opacity:.6">${M[c].length}</span></button>`).join("");
-tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.c)});
-let saved;try{saved=localStorage.getItem("glc-tab")}catch(e){}
-show(cats.includes(saved)?saved:"Coffee");
+tabs.addEventListener("click",e=>{const b=e.target.closest("[role=tab]");if(b)show(b.dataset.c)});
+tabs.addEventListener("keydown",e=>{const i=cats.indexOf(cur);let j=null;if(e.key==="ArrowRight")j=(i+1)%cats.length;if(e.key==="ArrowLeft")j=(i-1+cats.length)%cats.length;if(e.key==="Home")j=0;if(e.key==="End")j=cats.length-1;if(j!==null){e.preventDefault();show(cats[j],true)}});
+function search(){
+  const t=q.value.trim().toLowerCase();$("qClear").style.display=t?"block":"none";
+  if(!t){show(cur);return}
+  tabs.querySelectorAll("[role=tab]").forEach(b=>b.setAttribute("aria-selected","false"));movePill();
+  const hits=[];for(const c of cats)for(const r of M[c])if((r[0]+" "+(r[3]||"")+" "+c).toLowerCase().includes(t))hits.push(r);
+  grid.innerHTML=hits.length?hits.map(card).join(""):`<div class="empty"><p>Nothing on the menu matches “${esc(q.value.trim())}”.</p><button class="btn b-or" type="button" id="showAll">Show the coffee menu</button></div>`;
+  const sa=$("showAll");if(sa)sa.onclick=()=>show("Coffee");
+}
+q.addEventListener("input",search);
+$("qClear").onclick=()=>{q.value="";show(cur);q.focus()};
+new ResizeObserver(movePill).observe(tabs);
+show(cur);
 
-const sig=[["Gazelle Shot",28,32,"The house signature, layered and topped with coffee beans."],["Saffron Piccolo",23,47,"A short, golden-hued piccolo with a hint of saffron."],["Camel Burger",36,70,"Seasoned camel patty, melted cheese, fries on the side."],["Pistachio Shake",35,57,"Thick, creamy and drizzled with pistachio."],["Gazelle Heaven Croissant",35,67,"Our richest breakfast croissant, with a fresh rocca side."],["Pink Matcha",30,55,"Ceremonial matcha over berry, finished with matcha dust."],["London Chocolate Cake",25,94,"Dense layers of chocolate with a pot of extra sauce."]];
-const rail=document.getElementById("rail");
-rail.innerHTML=sig.map(([n,p,i,d])=>`<article><img src="${src(i)}" alt="${n}" loading="lazy"><div><h3>${n}</h3><b>${p} AED</b></div><p>${d}</p></article>`).join("");
+/* favourites rail */
+const fav=[["Gazelle Shot","The house signature, layered and crowned with coffee beans."],["Saffron Piccolo","A short espresso with steamed milk and a warm saffron note."],["Camel Burger","Seasoned camel patty and melted cheese, with fries on the side."],["Pistachio Shake","Thick and creamy, with pistachio drizzled down the cup."],["Gazelle Heaven Croissant","Our richest breakfast croissant, with a fresh rocca side."],["Pink Matcha","Matcha poured over berry, finished with a dusting of matcha."],["London Chocolate Cake","Dense chocolate layers with a pot of extra sauce."]];
+const rail=$("rail");
+rail.innerHTML=fav.map(([n,d])=>{const id=slug(n),r=ALL[id];return`<article><img src="${src(r.i)}" alt="${esc(n)}" width="440" height="440" loading="lazy"><div class="row"><h3>${esc(n)}</h3>${price(r.p)}</div><p>${esc(d)}</p>${addBtn(id)}</article>`}).join("");
 const step=d=>rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+20),behavior:"smooth"});
-document.getElementById("prev").onclick=()=>step(-1);document.getElementById("next").onclick=()=>step(1);
-rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(1)}if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}});
 
-const g=[["shadow","t","A Gazelle Lake cup casting a gazelle-shaped shadow"],["cheesecake","","Cheesecake with caramel sauce and two spoons"],["dome","","Chocolate cake revealed under a glass dome"],["burger_dark","t","Double cheeseburger on a wooden board"],["share","w","Friends sharing a bowl of French toast"],["espresso_sand","","Espresso on travertine"],["tray","","Two Gazelle Shots on a wooden tray"],["majlis","w","Customers in traditional dress at a Gazelle Lake coffee stand"],["honey","","Banana pudding with honey drizzle"],["burger_box","","Cheeseburger and fries in a Gazelle Cafe box"],["cake","","Slice of layered chocolate cake"],["burger","","Loaded cheeseburger with fries on an orange backdrop"]];
-document.getElementById("mosaic").innerHTML=g.map(([f,c,a])=>`<img class="${c}" src="img/photos/${f}.jpg" alt="${a}" loading="lazy">`).join("");
+/* gallery accordion */
+const G=[["shadow","Gazelle cup, gazelle shadow"],["cheesecake","Caramel cheesecake"],["share","French toast to share"],["burger_dark","The double cheeseburger"],["majlis","Coffee by the water"],["dome","Chocolate cake under glass"],["tray","Two Gazelle Shots"]];
+const acc=$("acc");
+acc.innerHTML=G.map(([f,a],i)=>`<a href="https://www.instagram.com/gazellelakecafe/" class="${i?"":"on"}" aria-label="${esc(a)}, view on Instagram"><img src="img/photos/${f}.jpg" alt="" loading="lazy"><span>${esc(a)}</span></a>`).join("");
+const open=a=>{acc.querySelectorAll("a").forEach(x=>x.classList.toggle("on",x===a))};
+acc.querySelectorAll("a").forEach(a=>{a.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")open(a)});a.addEventListener("focus",()=>open(a))});
 
-const s=["V60 pour-over","Spanish latte","Saffron piccolo","Camel burger","Pink matcha","Drive-thru","Open till 1 AM","Banana pudding"];
-document.getElementById("strip").innerHTML=[...s,...s].map(t=>`<span>${t}</span>`).join("");
+/* open-now status, Abu Dhabi time */
+function status(){
+  try{
+    const h=+new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dubai",hour:"numeric",hourCycle:"h23"}).format(new Date());
+    const open=h>=8||h<1;
+    $("status").innerHTML=open?`<b>Open now</b>, until 1 AM`:`<b class="closed">Closed</b>, opens 8 AM`;
+    $("heroMeta").textContent=`Bani Yas East 2, Abu Dhabi. ${open?"Open now until 1 AM.":"Closed now, opens at 8 AM."}`;
+  }catch(e){}
+}
+status();setInterval(status,60000);
+
+/* subtle hero parallax, mouse only */
+const hp=$("heroPic");
+if(matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches){
+  document.querySelector(".hero").addEventListener("pointermove",e=>{const r=hp.getBoundingClientRect();hp.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*-10+"px");hp.style.setProperty("--py",((e.clientY-r.top)/r.height-.5)*-10+"px")});
+}
+renderCart();
 }
 </script>
 </body>
