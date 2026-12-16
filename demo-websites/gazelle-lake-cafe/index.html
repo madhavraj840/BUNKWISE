@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gazelle Lake Cafe</title>
+<meta name="claude:search" content="A demo website for a specialty coffee and food cafe with takeaway and drive-thru service. Visitors browse a photo menu by category with prices, see current offers, a photo gallery, opening hours and ways to order. It is styled in the brand's orange and deep espresso colours with an elegant serif, like a modern cafe landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--or:#d9661f;--orD:#b9531a;--esp:#24150d;--peach:light-dark(#f6e3cd,#1b110b);--sand:light-dark(#fbf3ea,#140d08);--ink:light-dark(#2b1a10,#f4e6d6);--mut:light-dark(#7a5e4a,#c3a88f);--card:light-dark(#fff,#221710);--line:light-dark(#ead6bf,#3a291d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,5vw,50px)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.ar{font-family:Tajawal,sans-serif;direction:rtl}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible{outline:3px solid #f6b27a;outline-offset:3px}
+.b-or{background:var(--or);color:#fff}.b-or:hover{background:var(--orD)}
+.b-ghost{border-color:currentColor}
+.kick{font-weight:700;color:var(--or);margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--esp);color:#f6ead8;border-bottom:1px solid #3d2719}
+nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
+nav .logo img{height:50px;width:auto}
+nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;font-weight:500;opacity:.85}nav ul a:hover{opacity:1;color:#f6b27a}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav ul{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Gazelle Lake Cafe home"><img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee"></a>
+    <ul><li><a href="#menu">Menu</a></li><li><a href="#offers">Offers</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#visit">Visit</a></li></ul>
+    <a class="btn b-or" href="https://wa.me/971542204664">Order on WhatsApp</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--esp);color:#f6ead8;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:calc(100svh - 68px);max-height:860px}
+.hero .txt{padding:clamp(40px,7vw,96px) clamp(16px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(42px,6.4vw,84px)}
+.hero h1 span{color:#f08a45}
+.hero .ar{font-size:clamp(22px,2.6vw,30px);color:#e9c9a6;margin:0;text-align:left}
+.hero p.lead{font-size:18px;max-width:46ch;color:#e6d3bf;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:4px 0 0;list-style:none}
+.facts li{border:1px solid #5a3a26;border-radius:999px;padding:7px 14px;font-size:14px;color:#f1dcc6}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero .tag{position:absolute;left:20px;bottom:20px;background:var(--or);color:#fff;border-radius:16px;padding:12px 16px;font-weight:700;line-height:1.3;max-width:240px}
+.hero .tag small{display:block;font-weight:500;opacity:.9}
+@media(max-width:860px){.hero{grid-template-columns:1fr;max-height:none}.hero .pic{height:62vw;min-height:320px;order:-1}}
+</style>
+<header class="hero" id="top">
+  <div class="txt">
+    <p class="ar">غزال ليك كافيه</p>
+    <h1>Crafted coffee.<br><span>Delicious bites.</span></h1>
+    <p class="lead">Specialty coffee, matcha and a full kitchen of burgers, croissants and desserts, served fresh in our gazelle cups. Drive up in Bani Yas, order, and keep going.</p>
+    <ul class="facts"><li>Bani Yas, Abu Dhabi</li><li>Takeaway &amp; drive-thru</li><li>Daily 8 AM – 1 AM</li></ul>
+    <div class="cta"><a class="btn b-or" href="#menu">See the menu</a><a class="btn b-ghost" href="https://wa.me/971542204664">WhatsApp +971 54 220 4664</a></div>
+  </div>
+  <div class="pic"><img src="img/photos/hero.jpg" alt="Espresso pouring into two orange Gazelle Lake cups">
+    <div class="tag">Opening soon in Shamkha<small>Our second Abu Dhabi branch</small></div></div>
+</header>
+
+<style>
+.strip{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap}
+.strip .row{display:inline-flex;gap:44px;padding:16px 0;font-family:Marcellus,serif;font-size:22px;animation:slide 36s linear infinite}
+.strip .row span::after{content:"✦";margin-left:44px;opacity:.6;font-size:14px;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="strip" aria-hidden="true"><div class="row" id="strip"></div></div>
+
+<style>
+.how{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
+.how .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:44px}
+.how .head p{color:var(--mut);margin:0;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.steps figure{margin:0;background:var(--card);border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.steps img{aspect-ratio:4/5;width:100%;object-fit:cover}
+.steps figcaption{padding:20px 22px 24px}
+.steps h3{font-size:26px;margin-bottom:6px}
+.steps p{margin:0;color:var(--mut)}
+@media(max-width:860px){.how .head{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.steps img{aspect-ratio:16/11}}
+</style>
+<section class="how">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kick">The Gazelle Lake way</p><h2>Good coffee.<br>Better days.</h2></div>
+      <p>A home-grown Abu Dhabi cafe with a menu far bigger than its window: V60 pour-overs and saffron piccolos, camel burgers and truffle pasta, banana pudding and crepes. Everything is made to order and handed to you hot, iced or boxed.</p>
+    </div>
+    <div class="steps">
+      <figure><img src="img/photos/drive.jpg" alt="Two Gazelle Lake coffees handed through a car window with the Abu Dhabi skyline behind" loading="lazy"><figcaption><h3>Drive up</h3><p>Pull in at Bani Yas East 2. Quick drive-thru service so you can take your order and carry on.</p></figcaption></figure>
+      <figure><img src="img/photos/pour.jpg" alt="Barista pouring a V60 into a Gazelle Lake cup" loading="lazy"><figcaption><h3>Brewed to order</h3><p>Specialty beans from Ethiopia, Brazil and El Salvador, pulled as espresso or slow-poured through a V60.</p></figcaption></figure>
+      <figure><img src="img/photos/cupfood.jpg" alt="A Gazelle Lake dessert cup topped with crumble" loading="lazy"><figcaption><h3>Stay for a bite</h3><p>Breakfast croissants, burgers, shrimp, noodles, salads and desserts, all packed to travel well.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.sig{background:var(--esp);color:#f6ead8;padding:clamp(64px,9vw,110px) 0}
+.sig .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sig .kick{color:#f08a45}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid #6a4630;background:transparent;color:#f6ead8;font-size:20px;cursor:pointer}
+.arrows button:hover{background:var(--or);border-color:var(--or)}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail article{flex:0 0 min(300px,78vw);scroll-snap-align:start;background:#f2dcc3;color:#2b1a10;border-radius:22px;overflow:hidden}
+.rail img{width:100%;aspect-ratio:1;object-fit:cover}
+.rail div{padding:16px 20px 20px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.rail h3{font-size:22px}.rail b{color:var(--orD);white-space:nowrap}
+.rail p{margin:0 20px 20px;font-size:15px;color:#6d513e}
+</style>
+<section class="sig" aria-labelledby="sig-h">
+  <div class="wrap">
+    <div class="top"><div><p class="kick">House signatures</p><h2 id="sig-h">What Bani Yas orders</h2></div>
+      <div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Signature items"></div>
+  </div>
+</section>
+
+<style>
+.menu{background:var(--peach);padding:clamp(64px,9vw,120px) 0}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.menu .top p{color:var(--mut);margin:0;max-width:40ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:18px}
+.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--or);border-color:var(--or);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.item{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.item img{width:100%;aspect-ratio:1;object-fit:cover;background:#f3d4b2}
+.item div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.item h3{font-size:19px;line-height:1.2}
+.item small{color:var(--mut);font-size:13px;line-height:1.4}
+.item b{margin-top:auto;padding-top:6px;color:var(--or)}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item h3{font-size:16px}.item div{padding:10px 12px 12px}}
+</style>
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="top"><div><p class="kick">Full menu</p><h2 id="menu-h">From first cup to late-night crepe</h2></div><p>Prices in AED. Every drink and dish is photographed as it's served.</p></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="grid" id="grid" role="tabpanel"></div>
+  </div>
+</section>
+
+<style>
+.offers{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
+.offers h2{margin-bottom:36px}
+.ofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.of{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.of img{width:100%;aspect-ratio:1;object-fit:cover}
+.of div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.of h3{font-size:26px}
+.of .price{font-family:Marcellus,serif;font-size:40px;color:var(--or);line-height:1}
+.of .price s{font-size:20px;color:var(--mut);margin-left:8px}
+.of p{margin:0;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:18px 0 0}
+@media(max-width:860px){.ofs{grid-template-columns:1fr}.of img{aspect-ratio:16/10}}
+</style>
+<section class="offers" id="offers" aria-labelledby="of-h">
+  <div class="wrap">
+    <p class="kick">Offers</p><h2 id="of-h">Worth the stop</h2>
+    <div class="ofs">
+      <article class="of"><img src="img/photos/breakfast.jpg" alt="Breakfast combo: Spanish coffee with a cheese croissant" loading="lazy"><div><h3>Breakfast combo</h3><span class="price">37 AED<s>45</s></span><p>Smooth Spanish coffee with a fresh, flaky cheese croissant. Start the day right.</p></div></article>
+      <article class="of"><img src="img/photos/combo36.jpg" alt="V60 coffee with sea salt cookies" loading="lazy"><div><h3>V60 &amp; sea salt cookies</h3><span class="price">36 AED</span><p>Ethiopian V60, hot or iced, with our sea salt cookies. The week's pairing.</p></div></article>
+      <article class="of"><img src="img/photos/founding.jpg" alt="Founding member card with a Gazelle Lake cup" loading="lazy"><div><h3>Founding member</h3><span class="price">150 AED</span><p>Pay once and get 30% off for three full months. Limited to the first 50 members.</p></div></article>
+    </div>
+    <p class="note">Offers shown as posted on the cafe's Instagram; confirm current terms when ordering.</p>
+  </div>
+</section>
+
+<style>
+.gal{background:var(--esp);padding:clamp(64px,9vw,110px) 0;color:#f6ead8}
+.gal .kick{color:#f08a45}
+.gal h2{margin-bottom:34px}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,19vw,250px);gap:14px;grid-auto-flow:dense}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.mosaic .t{grid-row:span 2}.mosaic .w{grid-column:span 2}
+@media(max-width:700px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw}.mosaic .w{grid-column:span 2}}
+</style>
+<section class="gal" id="gallery" aria-labelledby="g-h">
+  <div class="wrap">
+    <p class="kick">@gazellelakecafe</p><h2 id="g-h">Savour the moment</h2>
+    <div class="mosaic" id="mosaic"></div>
+  </div>
+</section>
+
+<style>
+.soon{background:var(--or);color:#fff}
+.soon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
+.soon img{border-radius:24px;width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 30px 60px -30px #0007}
+.soon p{font-size:18px;max-width:44ch}
+.soon .btn{background:#fff;color:var(--orD)}
+@media(max-width:760px){.soon .wrap{grid-template-columns:1fr}}
+</style>
+<section class="soon" aria-labelledby="s-h">
+  <div class="wrap">
+    <div><p style="font-weight:700;margin:0 0 10px">New branch</p><h2 id="s-h">Opening soon in Shamkha</h2>
+      <p>The same cups, coffee and kitchen, closer to home for Shamkha. Follow along for the grand opening date.</p>
+      <a class="btn" href="https://maps.app.goo.gl/Q8JbJ4gKcJJV68uk6">See the Shamkha location</a></div>
+    <img src="img/photos/shamkha.jpg" alt="Gazelle Lake new branch announcement, opening soon in Shamkha" loading="lazy">
+  </div>
+</section>
+
+<style>
+.visit{background:var(--sand);padding:clamp(64px,9vw,120px) 0}
+.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:start}
+.vg .pic{border-radius:24px;overflow:hidden}.vg .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 26px;margin:28px 0 30px}
+dt{font-weight:700;color:var(--or)}dd{margin:0}
+.apps{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 26px;padding:0;list-style:none}
+.apps li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+@media(max-width:860px){.vg{grid-template-columns:1fr}.vg .pic{order:2}.vg .pic img{aspect-ratio:16/12}}
+</style>
+<section class="visit" id="visit" aria-labelledby="v-h">
+  <div class="wrap vg">
+    <div>
+      <p class="kick">Visit &amp; order</p><h2 id="v-h">Find us in Bani Yas</h2>
+      <dl>
+        <dt>Where</dt><dd>Bani Yas East 2, Abu Dhabi, UAE</dd>
+        <dt>Hours</dt><dd>Every day, 8:00 AM – 1:00 AM</dd>
+        <dt>Service</dt><dd>Takeaway and drive-thru. Catering for events on request.</dd>
+        <dt>Call</dt><dd>+971 54 220 4664 (calls &amp; WhatsApp)</dd>
+      </dl>
+      <p style="margin:0;font-weight:700">Also on delivery apps</p>
+      <ul class="apps"><li>Talabat</li><li>Beanz</li><li>Keeta</li><li>Careem</li></ul>
+      <div class="cta"><a class="btn b-or" href="https://wa.me/971542204664">Order on WhatsApp</a><a class="btn b-ghost" href="https://maps.app.goo.gl/RR8e3MvXuCHaMxGn8">Get directions</a></div>
+    </div>
+    <div class="pic"><img src="img/photos/carhop.jpg" alt="A tray of Gazelle Lake drinks served to a car at the drive-thru" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--esp);color:#d9c2aa;padding:48px 0 36px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+footer img{height:84px;width:auto}
+footer ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+footer a{text-decoration:none}footer a:hover{color:#f08a45}
+footer .fine{flex-basis:100%;border-top:1px solid #3d2719;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#a88e78}
+</style>
+<footer>
+  <div class="wrap">
+    <img src="img/logo-light.png" alt="Gazelle Lake Specialty Coffee">
+    <ul><li><a href="https://www.instagram.com/gazellelakecafe/">Instagram</a></li><li><a href="https://www.facebook.com/1335706312955953">Facebook</a></li><li><a href="https://wa.me/971542204664">WhatsApp</a></li></ul>
+    <div class="fine"><span>© 2026 Gazelle Lake Cafe · غزال ليك كافيه</span><span>Demo website by Bunkwise Technologies</span></div>
+  </div>
+</footer>
+
+<script>
+{
+const M={
+"Coffee":[["Gazelle Shot",28,32,"Our house signature"],["Cappuccino",23,33],["Espresso Brazil",16,34,"Also Ethiopia or El Salvador"],["Flat White",22,35],["Freddo",20,36],["Spanish Latte",24,37,"Iced"],["Spanish Latte Hot",25,44],["Macchiato",20,38],["Picolo",20,39],["Spanish Picolo",22,46],["Saffron Piccolo",23,47],["Cortado",21,61],["Spanish Cortado",24,40],["Pistachio Latte",26,62],["Pistachio Latte Iced",26,41],["Saffron Latte Hot",24,42],["Saffron Latte Iced",24,43],["Americano",18,45],["Affogato",25,48],["Tonic Espresso",24,50],["Cloudy Espresso",25,63],["V60 Specialty Coffee",25,"pour","Ethiopia Crown, Strawberry, Pineapple, Banana, Raspberry, Vanilla, Tobacco, Black Wolf"]],
+"Matcha & cold":[["Matcha",25,53],["Mango Matcha",30,52],["Cloudy Matcha",30,54],["Pink Matcha",30,55],["Acai Smoothie",32,51],["Chocolate Shake",30,56],["Pistachio Shake",35,57],["Black Killer Mojito",20,58],["Melody Love Mojito",20,59],["Sunrise Passion Mojito",25,60]],
+"Breakfast":[["Plain Croissant",16,64],["Egg Cheese Croissant",22,65],["Scrambled Egg Toast",25,66],["Gazelle Heaven Croissant",35,67],["Scrambled Egg Burger",28,68],["Egg Benedict Croissant",38,69]],
+"Burgers":[["Camel Burger",36,70,"With fries and sauce"],["New York Burger",38,73],["Buffalo Chicken Burger",35,71],["Classic Chicken Burger",30,72],["Truffle Burger Chicken",32,74]],
+"Shrimp & pasta":[["Buffalo Shrimp",38,75],["Crispy Fried Shrimp",30,76],["Dynamite Shrimp",35,77],["Truffle Pasta",35,78],["Penne Pasta",35,79,"Pink, white or red sauce"],["Gazelle Spicy Noodles",38,80],["Creamy Cheese Noodles",35,81]],
+"Salads & fries":[["Chicken Caesar Salad",35,82],["Tropical Shrimp Salad",30,83],["Rocca Salad",28,84],["Truffle Fries",25,85],["Crispy Tender Chicken Fries",30,86],["Chicken Fries",20,87]],
+"Desserts":[["Banana Pudding",25,88],["French Toast",30,90],["Gazelle Cream Toast",20,89],["Peanut Butter Toast",25,91],["Chocolate Crepes",18,92],["Mix Crepe",20,93],["Pistachio Crepe",20,95],["London Chocolate Cake",25,94]]};
+const src=i=>i==="pour"?"img/photos/pour.jpg":`img/menu/${String(i).padStart(2,"0")}.jpg`;
+const cats=Object.keys(M),tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
+function show(c){
+  tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.c===c));
+  grid.innerHTML=M[c].map(([n,p,i,d])=>`<article class="item"><img src="${src(i)}" alt="${n}" loading="lazy"><div><h3>${n}</h3>${d?`<small>${d}</small>`:""}<b>${p} AED</b></div></article>`).join("");
+  try{localStorage.setItem("glc-tab",c)}catch(e){}
+}
+tabs.innerHTML=cats.map(c=>`<button role="tab" data-c="${c}" id="tab-${c.replace(/\W+/g,"-")}">${c} <span style="opacity:.6">${M[c].length}</span></button>`).join("");
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.c)});
+let saved;try{saved=localStorage.getItem("glc-tab")}catch(e){}
+show(cats.includes(saved)?saved:"Coffee");
+
+const sig=[["Gazelle Shot",28,32,"The house signature, layered and topped with coffee beans."],["Saffron Piccolo",23,47,"A short, golden-hued piccolo with a hint of saffron."],["Camel Burger",36,70,"Seasoned camel patty, melted cheese, fries on the side."],["Pistachio Shake",35,57,"Thick, creamy and drizzled with pistachio."],["Gazelle Heaven Croissant",35,67,"Our richest breakfast croissant, with a fresh rocca side."],["Pink Matcha",30,55,"Ceremonial matcha over berry, finished with matcha dust."],["London Chocolate Cake",25,94,"Dense layers of chocolate with a pot of extra sauce."]];
+const rail=document.getElementById("rail");
+rail.innerHTML=sig.map(([n,p,i,d])=>`<article><img src="${src(i)}" alt="${n}" loading="lazy"><div><h3>${n}</h3><b>${p} AED</b></div><p>${d}</p></article>`).join("");
+const step=d=>rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+20),behavior:"smooth"});
+document.getElementById("prev").onclick=()=>step(-1);document.getElementById("next").onclick=()=>step(1);
+rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+const g=[["shadow","t","A Gazelle Lake cup casting a gazelle-shaped shadow"],["cheesecake","","Cheesecake with caramel sauce and two spoons"],["dome","","Chocolate cake revealed under a glass dome"],["burger_dark","t","Double cheeseburger on a wooden board"],["share","w","Friends sharing a bowl of French toast"],["espresso_sand","","Espresso on travertine"],["tray","","Two Gazelle Shots on a wooden tray"],["majlis","w","Customers in traditional dress at a Gazelle Lake coffee stand"],["honey","","Banana pudding with honey drizzle"],["burger_box","","Cheeseburger and fries in a Gazelle Cafe box"],["cake","","Slice of layered chocolate cake"],["burger","","Loaded cheeseburger with fries on an orange backdrop"]];
+document.getElementById("mosaic").innerHTML=g.map(([f,c,a])=>`<img class="${c}" src="img/photos/${f}.jpg" alt="${a}" loading="lazy">`).join("");
+
+const s=["V60 pour-over","Spanish latte","Saffron piccolo","Camel burger","Pink matcha","Drive-thru","Open till 1 AM","Banana pudding"];
+document.getElementById("strip").innerHTML=[...s,...s].map(t=>`<span>${t}</span>`).join("");
+}
+</script>
+</body>
+</html>
