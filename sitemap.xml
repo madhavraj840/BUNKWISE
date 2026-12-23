@@ -191,6 +191,27 @@
   </url>
 
   <url>
+    <loc>https://bunkwise.in/gesture/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://bunkwise.in/gesture/terms.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://bunkwise.in/gesture/licenses.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
     <loc>https://bunkwise.in/terms.html</loc>
     <lastmod>2026-09-18</lastmod>
     <changefreq>yearly</changefreq>
