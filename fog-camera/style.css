@@ -1,4 +1,4 @@
-:root { color-scheme: dark; }
+:root { color-scheme: light dark; }
 body { background:#0B0D10; color:#D0D4DA; font:16px/1.6 system-ui, Roboto, sans-serif; margin:0; padding:24px 20px 48px; }
 main { max-width:720px; margin:0 auto; }
 h1 { color:#F2F3F5; font-size:26px; line-height:1.25; margin:0 0 4px; }
@@ -13,3 +13,11 @@ pre { white-space:pre-wrap; font-size:12px; color:#9AA2AD; background:#15181D; b
 table { border-collapse:collapse; width:100%; font-size:14px; }
 td, th { border-bottom:1px solid #2A3038; text-align:left; padding:8px 6px; vertical-align:top; }
 th { color:#F2F3F5; }
+@media (prefers-color-scheme: light) {
+  body { background:#F3F5F8; color:#3D4651; }
+  h1, strong, th { color:#12161B; }
+  h2, a { color:#8A5200; }
+  .meta, pre { color:#5F6975; }
+  .box, pre { background:#FFFFFF; border-color:#CFD6DF; }
+  td, th { border-color:#CFD6DF; }
+}
