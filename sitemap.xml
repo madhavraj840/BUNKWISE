@@ -170,6 +170,27 @@
   </url>
 
   <url>
+    <loc>https://bunkwise.in/auto-clicker/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://bunkwise.in/auto-clicker/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://bunkwise.in/auto-clicker/licenses.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
     <loc>https://bunkwise.in/terms.html</loc>
     <lastmod>2026-09-18</lastmod>
     <changefreq>yearly</changefreq>
