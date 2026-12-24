@@ -225,7 +225,7 @@ section[id], #seo-plans, .work-card, .qa { scroll-margin-top: 16px; }
 .contact-alt { margin-top: 20px; font-size: 15px; }
 .contact-alt a { color: #fff; text-underline-offset: 3px; }
 
-/* WhatsApp + Telegram: round logo buttons that open into a labelled pill on hover, focus or tap */
+/* Email + Telegram: round logo buttons that open into a labelled pill on hover, focus or tap */
 .chat-bar {
     position: fixed; right: 16px; bottom: 16px; z-index: 50;
     display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
@@ -238,7 +238,7 @@ section[id], #seo-plans, .work-card, .qa { scroll-margin-top: 16px; }
 .chat-bar svg { flex-shrink: 0; }
 .chat-bar span { max-width: 0; overflow: hidden; white-space: nowrap; opacity: 0; transition: max-width .25s, opacity .2s, margin .25s; }
 .chat-bar a:hover span, .chat-bar a:focus-visible span, .chat-bar a.open span { max-width: 110px; opacity: 1; margin-left: 8px; }
-.chat-wa { background: #1d7a46; }
+.chat-mail { background: #1d7a46; }
 .chat-tg { background: #1a7fb8; }
 body:has(.chat-bar) .site-foot { padding-bottom: 150px; }
 
