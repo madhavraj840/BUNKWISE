@@ -5,7 +5,7 @@
 <h1>Privacy policy</h1>
 <p class="meta">Clipboard · Effective 24 December 2026</p>
 
-<div class="box"><strong>In short:</strong> what you copy stays on your phone. There is no account and we run no servers for the app, so we never see your clips. They are never sent, sold or used for ads. The free version shows ads from Google.</div>
+<div class="box"><strong>In short:</strong> what you copy stays on your phone. There is no account and we run no servers for your clips, so we never see them. They are never sent, sold or used for ads. The free version shows ads from Google. The app can send crash reports and usage counts; they never hold a clip, and you can switch them off.</div>
 
 <h2>Who we are</h2>
 <p>Clipboard ("the app", "we") is made by Bunkwise (<a href="https://bunkwise.in">bunkwise.in</a>). Questions about privacy: <a href="mailto:support@bunkwise.in">support@bunkwise.in</a>.</p>
@@ -25,7 +25,8 @@
 <tr><td>Your clips, notes and pictures</td><td>Kept in the app's private storage so you can find and paste them again.</td><td>Only when you share, print or back them up yourself</td></tr>
 <tr><td>The app a clip came from</td><td>Shown next to the clip, and used to skip the apps you left out.</td><td>Only inside a backup you make yourself</td></tr>
 <tr><td>Folders, tags and settings</td><td>To keep things the way you arranged them.</td><td>Only inside a backup you make yourself</td></tr>
-<tr><td>A small record of use</td><td>For example "opened the app", "copied a clip" or "saw the Pro page", never what was in a clip. The app uses it to time tips, notifications, offers and the question for a rating.</td><td>No</td></tr>
+<tr><td>A small record of use</td><td>For example "opened the app", "copied a clip" or "saw the Pro page", never what was in a clip. The app uses it to time tips, notifications, offers and the question for a rating.</td><td>The record itself: no. The same event names are counted as described in the next row</td></tr>
+<tr><td>Crash reports and usage counts</td><td>When the app crashes, Google Firebase Crashlytics gets the place in our code where it broke, the time, your device model, Android version, app version, free memory and a random installation ID. Google Analytics for Firebase counts event names, such as "Pro page opened", and which pages are used, with a random app ID, device model, language and rough area from the IP address; it may also use the advertising ID. We use this to repair the app and to see what people need. Clips, searches, folder names and the names of your other apps are never included.</td><td>Yes, to Google, which processes it for us. Switch it off in Settings &rsaquo; Privacy &rsaquo; Send crash reports</td></tr>
 <tr><td>Ads (free version only)</td><td>You may see an ad when you open the app, a small ad at the bottom, and ads you choose to watch to open a Pro tool. For this, Google AdMob collects your advertising ID and other device identifiers, your IP address (which gives your rough area), device model, language, which ads you saw or tapped, and technical data about the ads. Google and its ad partners use it to choose and measure ads, limit how often you see one and stop fraud.</td><td>Yes, to Google and its ad partners</td></tr>
 </table>
 
@@ -41,6 +42,8 @@
 <ul>
 <li><strong>Google Play</strong> handles payments, app updates and the rating card. We never see your card details; the app only learns whether this account owns Pro. See Google's <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
 <li><strong>Google AdMob</strong> shows the ads, and Google's User Messaging Platform asks for your consent where the law requires it. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that show its ads</a>.</li>
+<li><strong>Google Firebase</strong> (Crashlytics and Analytics) handles the crash reports and usage counts. Google keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+<li><strong>Google code scanner</strong> reads a QR code when you choose Scan. Google Play services shows the camera and gives the app only the text of the code, so the app needs no camera permission. Pictures are not kept.</li>
 <li><strong>Google ML Kit</strong> reads the text in a picture on your phone. The picture and the text are not uploaded. Google receives technical data about how the tool performs, such as device model and app version. See <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>.</li>
 </ul>
 <p>We do not sell your data for money. Under some laws, passing the advertising ID to Google for personalised ads counts as "sharing" or "selling"; the choices below let you say no.</p>
@@ -55,10 +58,10 @@
 <p>"Write to our CEO" opens your email app with your message, the app version and your phone's model and Android version. You can see and change all of it. We get it only when you press send, and use it only to answer you.</p>
 
 <h2>Backups</h2>
-<p>The app keeps its data out of Android's automatic cloud backup. A backup is a file that you make yourself and save where you want. Anyone who has that file may be able to read it, so keep it in a safe place.</p>
+<p>The app keeps its data out of Android's automatic cloud backup. A backup is a file that you make yourself and save where you want. If you turn on the weekly backup, the app writes that file into the folder you chose and keeps the newest four; pictures and protected clips are left out. If that folder belongs to a cloud app, the file goes to that cloud. Anyone who has that file may be able to read it, so keep it in a safe place.</p>
 
 <h2>Keeping and deleting your data</h2>
-<p>Clips stay until you delete them, or until the free history is full and the oldest ones move to Trash. Trash is emptied after the time you choose in Settings. To remove everything, use Android Settings › Apps › Clipboard › Storage › Clear data, or uninstall the app. We have no copy.</p>
+<p>Clips stay until you delete them, or until the free history is full and the oldest ones move to Trash. You can also let clips you no longer use move to Trash after a time you choose. Trash is emptied after the time you choose in Settings. To remove everything, use Android Settings › Apps › Clipboard › Storage › Clear data, or uninstall the app. We have no copy.</p>
 
 <h2>Security</h2>
 <p>Other apps cannot open the app's private storage. Clips in the Safe box open only after your phone's screen lock or fingerprint.</p>
