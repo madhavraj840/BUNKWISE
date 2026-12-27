@@ -419,4 +419,22 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://bunkwise.in/tapnub/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/tapnub/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/tapnub/licenses.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
