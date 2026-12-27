@@ -420,6 +420,24 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://bunkwise.in/app_android/notijar/privacy</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/app_android/notijar/terms</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/app_android/notijar/licenses</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://bunkwise.in/app_android/tallshot/privacy</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>yearly</changefreq>
