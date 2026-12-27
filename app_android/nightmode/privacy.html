@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen &amp; Notification Dimmer Privacy Policy</title>
+<meta name="description" content="Privacy policy for Screen &amp; Notification Dimmer (formerly Night Mode), the Android screen dimmer by BunkWise: Accessibility use, ads, analytics, permissions and your choices.">
+<link rel="canonical" href="https://bunkwise.in/app_android/nightmode/privacy">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/bunkwise-app.png" />
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--surface:#fff;--ink:#16181d;--ink-2:#4a4f59;--ink-3:#767b85;--line:#e2e2dc;--chip:#efefea;--notice:#eef3ff;--notice-line:#2f6bd8;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--surface:#1a1b1e;--ink:#ecebe6;--ink-2:#b3b5ba;--ink-3:#8a8d94;--line:#2c2e33;--chip:#26282c;--notice:#161d2b;--notice-line:#7aa7ff}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:56px 20px 40px}
+.hero{padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.025em;margin:10px 0 8px}
+.updated{font-size:14px;color:var(--ink-3)}
+.lede{font-size:18px;color:var(--ink-2);margin-top:18px;max-width:60ch}
+.toc{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:20px 24px;margin-bottom:40px}
+.toc-label{display:block;font-size:13px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.toc ol{padding-left:22px;columns:2;column-gap:32px;font-size:15px}
+.toc li{margin-bottom:4px;break-inside:avoid}
+.toc a{color:var(--ink-2);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+section{margin-bottom:36px;scroll-margin-top:16px}
+h2{font-size:21px;font-weight:600;letter-spacing:-.01em;margin-bottom:10px;display:flex;gap:12px;align-items:baseline}
+.num{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:400;color:var(--ink-3);min-width:22px}
+p{color:var(--ink-2);margin-bottom:12px}
+ul{color:var(--ink-2);padding-left:22px;margin-bottom:12px}li{margin-bottom:4px}
+b,strong{color:var(--ink);font-weight:500}
+.not-collected{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.not-collected span{font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:3px;color:var(--ink-2);background:var(--surface)}
+.card{border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.permission{padding:16px 20px}.permission+.permission{border-top:1px solid var(--line)}
+.p-title{font-weight:600;margin-bottom:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.p-desc{font-size:15px;color:var(--ink-2)}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:400;padding:1px 8px;border-radius:3px;background:var(--chip);color:var(--ink-3)}
+.notice{border:1px solid var(--line);border-left:4px solid var(--notice-line);background:var(--notice);border-radius:6px;padding:20px 22px;margin-bottom:24px}
+.notice-label{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--notice-line);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.notice p:last-child{margin-bottom:0}
+.stamp{border-top:1px solid var(--ink);padding-top:20px;margin:48px 0 32px}
+.stamp-label{font-size:13px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.stamp p{color:var(--ink);font-size:17px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-3)}
+@media (max-width:560px){.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="eyebrow">Screen &amp; Notification Dimmer</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 1, 2026</p>
+    <p class="lede">
+      This Privacy Policy describes how Screen &amp; Notification Dimmer (formerly called Night mode; "the App", "we", "us",
+      "our"), made by BunkWise Technologies, India, handles
+      information when you use it. The App's features work offline and it has no account. We
+      don't run servers of our own, but the App includes Google AdMob (optional rewarded ads),
+      Google Firebase Analytics and Crashlytics, and Microsoft Clarity, which collect some device
+      and usage data as described in Sections 3, 6 and 7. If you use "Refer a friend", the App also
+      uses Google Firebase Authentication (an anonymous ID) and Cloud Firestore to record invites. It optionally uses Android's
+      AccessibilityService API, explained first, in Section 1.
+    </p>
+  </header>
+
+  <section id="accessibility">
+    <h2><span class="num">1</span>Accessibility Service - what it sees, and why</h2>
+    <div class="notice">
+      <div class="notice-label">Accessibility API disclosure</div>
+      <p>
+        Screen &amp; Notification Dimmer uses Android's <b>AccessibilityService API</b>. It is <b>optional</b> and stays
+        off until you turn it on. Before Android's Accessibility settings open, the App shows a
+        screen explaining exactly what the service does, with <b>Allow</b> and <b>No thanks</b>
+        buttons - nothing happens unless you tap Allow and then switch the service on yourself.
+      </p>
+      <p>
+        The service does not read text on your screen, does not control or interact with other
+        apps, and does not collect, store or share any personal or sensitive data. Nothing it sees
+        ever leaves your phone.
+      </p>
+    </div>
+    <div class="card">
+      <div class="permission">
+        <div class="p-title">Better dimming</div>
+        <div class="p-desc">Lets the dimming layer also cover the status bar, notification shade, Quick Settings, keyboard, lock screen and the Settings app, which an ordinary overlay cannot reach.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Emergency off <span class="tag">optional</span></div>
+        <div class="p-desc">Watches only for the Volume Up + Volume Down button combination, so you can turn dimming off from anywhere. No other key presses are recorded, and the App never sees what you type.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Per-app profiles <span class="tag">Pro, optional</span></div>
+        <div class="p-desc">Reads which app is currently in the foreground (its package name), purely to apply the dim level you've chosen for that app. It is used only in memory - never logged, stored as history, or transmitted.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Auto-Dim <span class="tag">Pro, optional</span></div>
+        <div class="p-desc">While dimming and Auto-Dim are on, captures screenshots through Android's Accessibility screenshot API, shrinks each one to a tiny low-resolution grid, and measures its average brightness on-device to adjust the dim level. Each screenshot is processed in memory and discarded immediately - never saved as an image, never written to disk, never transmitted anywhere.</div>
+      </div>
+    </div>
+    <p style="margin-top:14px">
+      Emergency off, Per-app profiles and Auto-Dim each have their own switch, so turning one on
+      doesn't turn on the others. You can turn the service off at any time in Android
+      Settings &gt; Accessibility.
+    </p>
+  </section>
+
+  <nav class="toc" aria-label="Table of contents">
+    <span class="toc-label">On this page</span>
+    <ol>
+      <li><a href="#accessibility">Accessibility Service</a></li>
+      <li><a href="#offline-first">Offline-first approach</a></li>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#local-storage">Settings stored on your device</a></li>
+      <li><a href="#permissions">Permissions used</a></li>
+      <li><a href="#internet">Ads, analytics and internet use</a></li>
+      <li><a href="#sharing">Data sharing</a></li>
+      <li><a href="#security">Data security</a></li>
+      <li><a href="#retention">Retention &amp; deletion</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#links">Third-party links</a></li>
+      <li><a href="#oss">Third-party software</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="offline-first">
+    <h2><span class="num">2</span>Offline-first approach</h2>
+    <p>
+      Screen &amp; Notification Dimmer is designed to run entirely on your device. Turning the dimming overlay on or
+      off, choosing a dim level, scheduling bedtime hours, setting per-app profiles, saving
+      presets, and every other feature are all processed locally. We do not operate any servers
+      that collect, store, process, sell, rent, or share your settings, your usage, or anything
+      about how you use the App. The third-party services in Section 6 run on their providers'
+      own servers.
+    </p>
+  </section>
+
+  <section id="collect">
+    <h2><span class="num">3</span>Information we collect</h2>
+    <p>The App never asks for, and we never collect:</p>
+    <div class="not-collected">
+      <span>Name</span><span>Email address</span><span>Phone number</span>
+      <span>Physical address</span><span>Location</span>
+      <span>Payment information</span><span>Contacts</span>
+      <span>Browsing history</span><span>Content of other apps</span>
+    </div>
+    <p>
+      The only exception is a message you choose to send us with "Write to our CEO" (Section 6),
+      which reaches us from your own email account.
+    </p>
+    <p>
+      The App has no account system: you never create an account, give a name or sign in. The
+      third-party services built into the App do collect some data automatically, through their own SDKs:
+    </p>
+    <ul>
+      <li><b>Device and app identifiers</b> - the Android advertising ID (AdMob), and app-instance
+        or installation IDs (Firebase, Clarity)</li>
+      <li><b>Device information</b> - phone model, Android version, language, and approximate
+        region derived from your IP address</li>
+      <li><b>App usage</b> - which of the App's screens are opened and how they are used (taps,
+        scrolls); which features you use and the choices you make in the App, such as dim levels,
+        schedule times, colour filter, theme and whether a feature is switched on; permissions
+        granted or declined; Pro status and plan chosen; ads shown and watched; ratings given</li>
+      <li><b>Diagnostics</b> - crash reports and performance data</li>
+      <li><b>Refer a friend</b> (only if you share an invite or install from one) - an anonymous,
+        random Firebase ID that is not linked to your name, email or Google account, and a scrambled
+        (one-way hashed) code made from your phone's Android ID, so the same phone can't claim an
+        invite twice. Section 6 has the details.</li>
+    </ul>
+    <p>Section 6 says which service collects what, and why.</p>
+  </section>
+
+  <section id="local-storage">
+    <h2><span class="num">4</span>Settings stored on your device</h2>
+    <p>The App stores your preferences locally, using Android's standard app-storage mechanism, so they persist between sessions:</p>
+    <ul>
+      <li>Dimming on/off state and dim level</li>
+      <li>Schedule on/off times and repeat days</li>
+      <li>Per-app profile list and levels</li>
+      <li>Saved presets</li>
+      <li>Color filter/tint choice</li>
+      <li>Notification and Quick Settings tile preferences</li>
+      <li>Local usage statistics (total time dimmed, session count) shown back to you in the App</li>
+    </ul>
+    <p>These stored settings stay on your device. The analytics in Section 6 receive events about
+      how features are used, which can include a value you chose (for example a dim level or
+      schedule time), but never the list of apps in your per-app profiles or their package names.</p>
+  </section>
+
+  <section id="permissions">
+    <h2><span class="num">5</span>Permissions used by the App</h2>
+    <div class="card">
+      <div class="permission">
+        <div class="p-title">Display over other apps</div>
+        <div class="p-desc">Draws the darkening overlay itself - the one permission the App's core function depends on.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Notifications</div>
+        <div class="p-desc">Shows an ongoing status notification while dimming is on, with optional quick-adjust buttons.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Accessibility <span class="tag">optional</span></div>
+        <div class="p-desc">Powers the features described in Section 1, and nothing else.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Battery settings shortcut <span class="tag">optional</span></div>
+        <div class="p-desc">Some phone manufacturers aggressively stop background apps. The App can open Android's battery optimization settings so you can exempt it yourself; it does not request the special "ignore battery optimizations" permission.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Run at startup</div>
+        <div class="p-desc">Lets the App restore your schedule and, if you've turned that on, resume dimming after your phone restarts.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Motion sensor <span class="tag">optional</span></div>
+        <div class="p-desc">Only if you turn on shake to turn off: while dimming is on, the App reads the accelerometer to notice a firm shake. Readings are used in the moment and never stored or sent. Android needs no special permission for this.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Vibration</div>
+        <div class="p-desc">Haptic feedback on certain interactions.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Foreground service</div>
+        <div class="p-desc">Android requires an ongoing, visible service (with a notification) for an app like this to keep the overlay active reliably - that's what this provides.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Google Play Billing</div>
+        <div class="p-desc">Lets you buy Pro (a weekly subscription or a one-time lifetime purchase) through Google Play, and lets the App check whether you own it.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Advertising ID</div>
+        <div class="p-desc">Added by Google's AdMob SDK so it can serve and measure ads. You can reset or delete it any time in Android Settings &gt; Privacy &gt; Ads.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Internet and network state</div>
+        <div class="p-desc">Used by Google Play Billing, Google Play in-app updates and the in-app review prompt, AdMob, Firebase and Microsoft Clarity (Section 6). The App's own features don't need it.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="internet">
+    <h2><span class="num">6</span>Ads, analytics and internet use</h2>
+    <p>
+      Dimming and every other feature of the App work fully offline. The App never sends anything
+      another app shows on screen, what you type, or which apps you use, to us or anyone else.
+      Network traffic comes only from these services:
+    </p>
+    <div class="card">
+      <div class="permission">
+        <div class="p-title">Google AdMob <span class="tag">ads</span></div>
+        <div class="p-desc">Shows a rewarded video ad only when you choose "Watch an ad" to unlock a Pro feature for a while. AdMob may use the advertising ID, device information, IP address and ad interactions to serve, personalise and measure ads and to prevent fraud. In the EEA, the UK and Switzerland the App asks for your consent first through Google's consent form, and elsewhere offers the privacy choices local law requires. You can turn off personalised ads in Android Settings &gt; Privacy &gt; Ads. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from apps that use its services</a>.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Google Firebase Analytics &amp; Crashlytics <span class="tag">analytics, diagnostics</span></div>
+        <div class="p-desc">Tells us which features are used, how often and with which settings (see Section 3), and sends a report with technical details (device model, Android version, the code that failed) when the App crashes, so we can fix problems. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Microsoft Clarity <span class="tag">analytics</span></div>
+        <div class="p-desc">Records how the App's own screens are used - screens opened, taps and scrolls, as session replays of the App's interface - to show us where people get stuck. It only sees the App's own screens, never other apps. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Your consent in the EEA, the UK and Switzerland</div>
+        <div class="p-desc">There, Firebase Analytics and Microsoft Clarity only start after you agree in the consent form, and stop if you withdraw it later under Settings &gt; Ad privacy choices. Crash reports (Crashlytics) are still sent, so we can fix crashes.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Google Play <span class="tag">purchases, rating</span></div>
+        <div class="p-desc">When you buy Pro, when the App checks whether you own it, when Google Play shows its rating prompt, and when the App checks Google Play for an update to offer you. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">Refer a friend (Google Firebase Authentication &amp; Cloud Firestore) <span class="tag">optional, invites</span></div>
+        <div class="p-desc">Only when you share an invite, or install the App from someone's invite link. The App gets an anonymous, random Firebase ID (no name, email or Google account) and puts it in your Google Play invite link. When a friend installs from it, their App stores one small record in Cloud Firestore: the inviter's anonymous ID, the friend's anonymous ID, the time, a scrambled (one-way hashed) code made from the phone's Android ID - never the Android ID itself. That record is how both of you get your free Pro days and how the same phone is stopped from claiming twice; only the inviter's App can count records that name it. Nothing about your contacts, the app you shared through or the message is sent. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>.</div>
+      </div>
+      <div class="permission">
+        <div class="p-title">"Write to our CEO" <span class="tag">optional, email</span></div>
+        <div class="p-desc">If you long-press the app icon and choose Write to our CEO, the App opens your own email app with your message, the App version, your Android version and your phone's maker and model filled in. Nothing is sent until you press send there, and it comes to us as a normal email with your email address. We use it only to reply and fix problems. Analytics records only that a message was started, never its text.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sharing">
+    <h2><span class="num">7</span>Data sharing and third parties</h2>
+    <p>
+      We do not sell your personal information. The data described in Section 6 is collected by
+      and shared with Google (AdMob, Firebase, Google Play) and Microsoft (Clarity), who process
+      it under their own privacy policies, linked above. Purchases are processed entirely by
+      Google Play; we never see your payment details. All of this traffic is encrypted in
+      transit.
+    </p>
+  </section>
+
+  <section id="security">
+    <h2><span class="num">8</span>Data security</h2>
+    <p>
+      We operate no servers of our own. The only database the App writes to is Google Cloud
+      Firestore, for Refer a friend, holding the anonymous invite records described in Section 6;
+      access rules let each App create only its own record and read only records naming it. Data collected by
+      the third-party services in Section 6 is stored and secured by those providers. Information stored by the App remains on your device; keeping your
+      device itself secure (screen lock, OS updates, and so on) is what protects it.
+    </p>
+  </section>
+
+  <section id="retention">
+    <h2><span class="num">9</span>Data retention and deletion</h2>
+    <p>Data stored locally by the App remains entirely under your control. You can delete it by:</p>
+    <ul>
+      <li>Using <b>"Reset everything"</b> on the App's "Is everything working?" screen (Settings)</li>
+      <li>Clearing the App's storage through Android Settings</li>
+      <li>Uninstalling the App, which removes everything the App stored on your phone</li>
+    </ul>
+    <p>
+      Data held by Google and Microsoft is kept for the periods set in their own policies. You
+      can reset your advertising ID in Android Settings, or write to us at the address in
+      Section 14 and we'll ask those services to delete data linked to your installation.
+    </p>
+    <p>
+      Refer a friend records are kept so that the same phone can't claim an invite again after a
+      reinstall. They hold no name or contact details. To have yours deleted, write to us at the
+      address in Section 14.
+    </p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">10</span>Children's privacy</h2>
+    <p>
+      The App is not directed at children under 13, and we do not knowingly collect information
+      from them. If you believe a child has used the App, contact us and we'll help remove any
+      related data.
+    </p>
+  </section>
+
+  <section id="links">
+    <h2><span class="num">11</span>Third-party links</h2>
+    <p>
+      The App can open a few things outside itself: Android's share menu (for Refer a friend), its Google Play store page, Google Play's
+      subscription management page, your email app (for "Write to our CEO") and Android's own
+      system settings. Those services have their own privacy policies, which we don't control.
+    </p>
+  </section>
+
+  <section id="oss">
+    <h2><span class="num">12</span>Third-party and open source software</h2>
+    <p>
+      The App is built with Android and Jetpack Compose libraries, Lottie (animations) and Coil
+      (images), each under its open-source license (Apache License 2.0). It also uses Google's Play
+      Billing Library (for purchases), Play In-App Review Library (for the rating prompt) and Play
+      In-App Updates Library (to offer new versions), provided by
+      Google under its own terms, plus Google Mobile Ads (AdMob) with Google's User Messaging
+      Platform (consent), Firebase Analytics, Crashlytics, Authentication and Cloud Firestore, the Play Install Referrer
+      Library, and Microsoft Clarity - see Section 6.
+    </p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">13</span>Changes to this Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this
+      page, with the "Last updated" date above revised accordingly. We encourage you to review
+      it periodically.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">14</span>Contact us</h2>
+    <p>If you have any questions, suggestions, or concerns about this Privacy Policy, contact us at:</p>
+    <p style="margin-top:-4px"><b>Email:</b> <a href="mailto:support@bunkwise.in">support@bunkwise.in</a></p>
+  </section>
+
+  <div class="stamp">
+    <div class="stamp-label">In short</div>
+    <p>Screen &amp; Notification Dimmer has no account and no servers of its own. Ads you choose to watch (AdMob) and analytics (Firebase, Clarity) collect device and usage data through Google and Microsoft. Refer a friend stores anonymous invite records in Google's Cloud Firestore. The optional Accessibility service only does what Section 1 describes, and nothing it sees leaves your phone.</p>
+  </div>
+
+  <footer>
+    <span>Screen &amp; Notification Dimmer &middot; BunkWise Technologies</span>
+    <span>Privacy Policy &middot; Last updated December 1, 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>

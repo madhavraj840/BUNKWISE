@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://bunkwise.in/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -101,7 +101,7 @@
 
   <url>
     <loc>https://bunkwise.in/about.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -135,95 +135,95 @@
   </url>
 
   <url>
-    <loc>https://bunkwise.in/QRScanner&amp;BarcodeGeneratorprivacypolicy.html</loc>
+    <loc>https://bunkwise.in/app_android/qr-scanner/privacy</loc>
     <lastmod>2026-06-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/privacypolicynightmode.html</loc>
+    <loc>https://bunkwise.in/app_android/nightmode/privacy</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/fog-camera/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/fog-camera/privacy</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/fog-camera/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/fog-camera/terms</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/fog-camera/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/fog-camera/licenses</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/auto-clicker/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/auto-clicker/privacy</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/auto-clicker/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/auto-clicker/terms</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/auto-clicker/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/auto-clicker/licenses</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/clipboard/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/clipboard/privacy</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/clipboard/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/clipboard/terms</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/clipboard/licenses.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://bunkwise.in/gesture/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/clipboard/licenses</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/gesture/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/gesture/privacy</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bunkwise.in/gesture/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/gesture/terms</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://bunkwise.in/app_android/gesture/licenses</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
@@ -366,75 +366,87 @@
   </url>
   <!-- COST-GUIDES:END -->
   <url>
-    <loc>https://bunkwise.in/rise-ritual/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/rise-ritual/privacy</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/rise-ritual/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/rise-ritual/terms</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/rise-ritual/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/rise-ritual/licenses</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/speedometer/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/speedometer/privacy</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/speedometer/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/speedometer/terms</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/speedometer/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/speedometer/licenses</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/orientation-control/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/orientation-control/privacy</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/orientation-control/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/orientation-control/terms</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/orientation-control/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/orientation-control/licenses</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/tapnub/privacy.html</loc>
+    <loc>https://bunkwise.in/app_android/tapnub/privacy</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/tapnub/terms.html</loc>
+    <loc>https://bunkwise.in/app_android/tapnub/terms</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://bunkwise.in/tapnub/licenses.html</loc>
+    <loc>https://bunkwise.in/app_android/tapnub/licenses</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/app_android/nightmode/terms</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bunkwise.in/app_android/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
