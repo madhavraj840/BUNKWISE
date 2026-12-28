@@ -58,14 +58,14 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <header class="hero">
     <span class="eyebrow">Screen &amp; Notification Dimmer</span>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 1, 2026</p>
+    <p class="updated">Last updated: December 28, 2026</p>
     <p class="lede">
       This Privacy Policy describes how Screen &amp; Notification Dimmer (formerly called Night mode; "the App", "we", "us",
       "our"), made by BunkWise Technologies, India, handles
       information when you use it. The App's features work offline and it has no account. We
-      don't run servers of our own, but the App includes Google AdMob (optional rewarded ads),
+      don't run servers of our own, but the App includes Google AdMob (ads),
       Google Firebase Analytics and Crashlytics, and Microsoft Clarity, which collect some device
-      and usage data as described in Sections 3, 6 and 7. If you use "Refer a friend", the App also
+      and usage data as described in Sections 3, 6 and 7. Versions before 8.2 also had "Refer a friend", which
       uses Google Firebase Authentication (an anonymous ID) and Cloud Firestore to record invites. It optionally uses Android's
       AccessibilityService API, explained first, in Section 1.
     </p>
@@ -171,7 +171,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
         schedule times, colour filter, theme and whether a feature is switched on; permissions
         granted or declined; Pro status and plan chosen; ads shown and watched; ratings given</li>
       <li><b>Diagnostics</b> - crash reports and performance data</li>
-      <li><b>Refer a friend</b> (only if you share an invite or install from one) - an anonymous,
+      <li><b>Refer a friend</b> (versions before 8.2 only, and only if you share an invite or install from one) - an anonymous,
         random Firebase ID that is not linked to your name, email or Google account, and a scrambled
         (one-way hashed) code made from your phone's Android ID, so the same phone can't claim an
         invite twice. Section 6 has the details.</li>
@@ -256,7 +256,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="card">
       <div class="permission">
         <div class="p-title">Google AdMob <span class="tag">ads</span></div>
-        <div class="p-desc">Shows a rewarded video ad only when you choose "Watch an ad" to unlock a Pro feature for a while. AdMob may use the advertising ID, device information, IP address and ad interactions to serve, personalise and measure ads and to prevent fraud. In the EEA, the UK and Switzerland the App asks for your consent first through Google's consent form, and elsewhere offers the privacy choices local law requires. You can turn off personalised ads in Android Settings &gt; Privacy &gt; Ads. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from apps that use its services</a>.</div>
+        <div class="p-desc">Shows a rewarded video ad when you choose "Watch an ad" to unlock a Pro feature for a while and, from version 8.2, an ad when you open the App. With Pro there are no ads when you open it. AdMob may use the advertising ID, device information, IP address and ad interactions to serve, personalise and measure ads and to prevent fraud. In the EEA, the UK and Switzerland the App asks for your consent first through Google's consent form, and elsewhere offers the privacy choices local law requires. You can turn off personalised ads in Android Settings &gt; Privacy &gt; Ads. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from apps that use its services</a>.</div>
       </div>
       <div class="permission">
         <div class="p-title">Google Firebase Analytics &amp; Crashlytics <span class="tag">analytics, diagnostics</span></div>
@@ -276,7 +276,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
       </div>
       <div class="permission">
         <div class="p-title">Refer a friend (Google Firebase Authentication &amp; Cloud Firestore) <span class="tag">optional, invites</span></div>
-        <div class="p-desc">Only when you share an invite, or install the App from someone's invite link. The App gets an anonymous, random Firebase ID (no name, email or Google account) and puts it in your Google Play invite link. When a friend installs from it, their App stores one small record in Cloud Firestore: the inviter's anonymous ID, the friend's anonymous ID, the time, a scrambled (one-way hashed) code made from the phone's Android ID - never the Android ID itself. That record is how both of you get your free Pro days and how the same phone is stopped from claiming twice; only the inviter's App can count records that name it. Nothing about your contacts, the app you shared through or the message is sent. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>.</div>
+        <div class="p-desc">Only in versions before 8.2; the feature was removed in 8.2. It applied only when you shared an invite, or installed the App from someone's invite link. The App gets an anonymous, random Firebase ID (no name, email or Google account) and puts it in your Google Play invite link. When a friend installs from it, their App stores one small record in Cloud Firestore: the inviter's anonymous ID, the friend's anonymous ID, the time, a scrambled (one-way hashed) code made from the phone's Android ID - never the Android ID itself. That record is how both of you get your free Pro days and how the same phone is stopped from claiming twice; only the inviter's App can count records that name it. Nothing about your contacts, the app you shared through or the message is sent. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>.</div>
       </div>
       <div class="permission">
         <div class="p-title">"Write to our CEO" <span class="tag">optional, email</span></div>
@@ -300,7 +300,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <h2><span class="num">8</span>Data security</h2>
     <p>
       We operate no servers of our own. The only database the App writes to is Google Cloud
-      Firestore, for Refer a friend, holding the anonymous invite records described in Section 6;
+      Firestore, for Refer a friend (versions before 8.2), holding the anonymous invite records described in Section 6;
       access rules let each App create only its own record and read only records naming it. Data collected by
       the third-party services in Section 6 is stored and secured by those providers. Information stored by the App remains on your device; keeping your
       device itself secure (screen lock, OS updates, and so on) is what protects it.
@@ -339,7 +339,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <section id="links">
     <h2><span class="num">11</span>Third-party links</h2>
     <p>
-      The App can open a few things outside itself: Android's share menu (for Refer a friend), its Google Play store page, Google Play's
+      The App can open a few things outside itself: Android's share menu (for Refer a friend, before version 8.2), its Google Play store page, Google Play's
       subscription management page, your email app (for "Write to our CEO") and Android's own
       system settings. Those services have their own privacy policies, which we don't control.
     </p>
@@ -353,8 +353,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
       Billing Library (for purchases), Play In-App Review Library (for the rating prompt) and Play
       In-App Updates Library (to offer new versions), provided by
       Google under its own terms, plus Google Mobile Ads (AdMob) with Google's User Messaging
-      Platform (consent), Firebase Analytics, Crashlytics, Authentication and Cloud Firestore, the Play Install Referrer
-      Library, and Microsoft Clarity - see Section 6.
+      Platform (consent), Firebase Analytics and Crashlytics, Microsoft Clarity and, before version 8.2, Firebase
+      Authentication, Cloud Firestore and the Play Install Referrer Library - see Section 6.
     </p>
   </section>
 
@@ -375,12 +375,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 
   <div class="stamp">
     <div class="stamp-label">In short</div>
-    <p>Screen &amp; Notification Dimmer has no account and no servers of its own. Ads you choose to watch (AdMob) and analytics (Firebase, Clarity) collect device and usage data through Google and Microsoft. Refer a friend stores anonymous invite records in Google's Cloud Firestore. The optional Accessibility service only does what Section 1 describes, and nothing it sees leaves your phone.</p>
+    <p>Screen &amp; Notification Dimmer has no account and no servers of its own. Ads (AdMob) and analytics (Firebase, Clarity) collect device and usage data through Google and Microsoft. Refer a friend, in versions before 8.2, stores anonymous invite records in Google's Cloud Firestore. The optional Accessibility service only does what Section 1 describes, and nothing it sees leaves your phone.</p>
   </div>
 
   <footer>
     <span>Screen &amp; Notification Dimmer &middot; BunkWise Technologies</span>
-    <span>Privacy Policy &middot; Last updated December 1, 2026</span>
+    <span>Privacy Policy &middot; Last updated December 28, 2026</span>
   </footer>
 
 </div>
