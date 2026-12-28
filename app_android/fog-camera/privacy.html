@@ -14,10 +14,10 @@
 <table>
 <tr><th>Data</th><th>What we do with it</th><th>Leaves your phone?</th></tr>
 <tr><td>Camera picture</td><td>Cleared of fog live, and used to estimate visibility, track the tail lights of vehicles ahead and spot vehicles, people and animals. All of this runs on your phone.</td><td>No</td></tr>
-<tr><td>Dashcam recordings (optional)</td><td>Saved as video files in your phone's Movies/FogCamera folder. The whole drive is recorded in 5-minute files; when storage runs low the oldest recordings are deleted. The video shows the date and time, and your speed when location is on. No sound is recorded.</td><td>No, unless you share a file yourself</td></tr>
+<tr><td>Dashcam recordings (optional)</td><td>Saved as video files in your phone's Movies/FogCamera folder. The whole drive is recorded in 5-minute files; when storage runs low the oldest recordings are deleted. The video shows the date and time, and your speed when location is on. With your permission, sound is recorded too: the app asks for the microphone when you turn on the dashcam, and uses it only while the dashcam records. You can turn sound off in Settings › Dashcam.</td><td>No, unless you share a file yourself</td></tr>
 <tr><td>Before and after picture</td><td>While you drive in fog the app keeps one picture of the road, as the camera saw it and cleared, to show you on the Drive finished page. It is replaced by the next drive and left out of Android backup.</td><td>Only if you share it yourself</td></tr>
 <tr><td>Precise location (GPS)</td><td>Your speed (also shown in dashcam videos), the km you drive, the crash SOS message and the place in an accident report.</td><td>Only inside an SOS message or a report you choose to send</td></tr>
-<tr><td>SOS contact (optional)</td><td>The phone number you pick is saved on your phone. After a crash-size jolt and a countdown you can cancel, the app opens your messaging app with a message and your position. You press Send.</td><td>Only if you send the message</td></tr>
+<tr><td>SOS contact (optional)</td><td>The name and phone number you pick are saved on your phone. A tap on the contact calls that number; a tap on the message row opens your messaging app with your position. After a crash-size jolt and a countdown you can cancel, the app opens your messaging app with a message and your position. You press Send.</td><td>Only if you send the message</td></tr>
 <tr><td>Trips</td><td>Start time, end time and distance of each drive, and whether you marked it as work or private. No route is kept. The km also drive the car care reminders. You can delete all trips under My car › Trips.</td><td>No (see "Android backup")</td></tr>
 <tr><td>Car papers (optional, Pro)</td><td>Photos you take or pick of papers such as insurance or licence, and their end dates, to show them and to remind you. They are kept in the app's private storage and are left out of Android backup.</td><td>No</td></tr>
 <tr><td>Car care list (optional, Pro)</td><td>What you want to be reminded of, and your car's km.</td><td>No (see "Android backup")</td></tr>
@@ -52,7 +52,7 @@
 <p>There are no ads on the live road view, in dashcam videos, on the car screen, or on the accident, emergency number and car paper pages.</p>
 
 <h2>Android backup</h2>
-<p>If backup is switched on in your phone's settings, Android saves the app's settings (including the SOS number), trips and care list to your own Google account. Car papers and accident reports are left out. You can switch backup off in Android settings.</p>
+<p>If backup is switched on in your phone's settings, Android saves the app's settings (including the SOS contact), trips and care list to your own Google account. Car papers and accident reports are left out. You can switch backup off in Android settings.</p>
 
 <h2>Version 1.1 and older</h2>
 <p>Versions up to 1.1 also have a fog forecast. To get it, they send your area, rounded to about 10 km, to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>. Newer versions do not.</p>
@@ -67,7 +67,7 @@
 <p>Everything the app keeps is on your phone; we have no servers that hold your data. Delete trips and papers in the app under My car. Accident reports have no delete button, so that nobody loses one by mistake; clearing the app's data removes them. Delete dashcam videos on the Videos page, or from Movies/FogCamera with any file or gallery app. To remove everything else, use Android Settings › Apps › Fog Camera › Storage › Clear data, or uninstall the app.</p>
 
 <h2>Permissions</h2>
-<p>Camera, location, notifications, internet and advertising ID, each used only as described above. The app asks for location only after it has explained what it is for, never on the first screen. You can turn any permission off in Android settings; the parts that need it will stop working.</p>
+<p>Camera, microphone (only for sound in dashcam videos), location, phone calls (only to call your emergency contact when you tap it), notifications, internet and advertising ID, each used only as described above. The app asks for location only after it has explained what it is for, never on the first screen. You can turn any permission off in Android settings; the parts that need it will stop working.</p>
 
 <h2>Your rights</h2>
 <p>Depending on where you live (for example under India's DPDP Act, the GDPR or US state laws) you may ask what data we hold, ask for it to be deleted, or object to its use. Because we keep nothing on our own servers, most of this is in your hands on the phone. For ad data, use the choices above and your <a href="https://myadcenter.google.com">Google ad settings</a>. For Firebase data tied to your app-instance ID, write to <a href="mailto:support@bunkwise.in">support@bunkwise.in</a> and we will ask Google to delete it.</p>
@@ -76,7 +76,7 @@
 <p>The app is meant for drivers and is not aimed at children under 13. We do not knowingly collect data from children.</p>
 
 <h2>Recording other people</h2>
-<p>Dashcam video and accident photos can show other people, their papers and number plates. You are responsible for following the recording and privacy laws where you drive.</p>
+<p>Dashcam video and accident photos can show other people, their papers and number plates, and dashcam sound can include their voices. You are responsible for following the recording and privacy laws where you drive.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be in the app and at <a href="https://bunkwise.in/fog-camera/privacy.html">bunkwise.in/fog-camera/privacy.html</a>, with a new date at the top.</p>
@@ -84,5 +84,5 @@
 <h2>Contact</h2>
 <p>Bunkwise · <a href="mailto:support@bunkwise.in">support@bunkwise.in</a> · <a href="https://bunkwise.in">bunkwise.in</a></p>
 
-<p class="meta">See also: <a href="terms.html">Terms of use</a> · <a href="licenses.html">Open-source licenses</a></p>
+<p class="meta">See also: <a href="terms">Terms of use</a> · <a href="licenses">Open-source licenses</a></p>
 </main></body></html>
