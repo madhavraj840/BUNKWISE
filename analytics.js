@@ -16,7 +16,7 @@
 
     var choice = null;
     try { choice = localStorage.getItem(KEY); } catch (e) {}
-    // ponytail: the browser time zone stands in for location (EU/EEA, UK, Switzerland);
+    // the browser time zone stands in for location (EU/EEA, UK, Switzerland);
     // a VPN or travelling visitor can be misjudged. Swap for geo-IP or a consent platform if that matters.
     var tz = '';
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
@@ -26,7 +26,7 @@
     // The heavy third-party scripts (gtag.js ~150 KB, clarity.js) are fetched only after the visitor
     // first scrolls, taps or types, or 3.5 s after load, so they never compete with the page itself.
     // Calls made before that are queued and sent once the scripts arrive.
-    // ponytail: a visitor who leaves within ~3 s without touching the page is not counted.
+    // a visitor who leaves within ~3 s without touching the page is not counted.
     var booted = false, clarityWanted = false;
     function addScript(src) { var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); }
     function boot() {
